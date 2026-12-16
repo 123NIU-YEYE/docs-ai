@@ -60,6 +60,9 @@ git submodule update --init --recursive
 本仓库以 submodule 方式聚合各组件源码；
 
 ```bash
+# 更新源
+sudo apt update
+
 # source环境变量
 source build/envsetup.sh
 
