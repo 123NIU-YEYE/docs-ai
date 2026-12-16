@@ -56,7 +56,7 @@ Open **Settings → Features → File Search**, choose the knowledge base path, 
 
 ![File search indexing settings](../images/files-search-settings.png)
 
-Figure: **Settings → Features → File Search** shows indexing status, the knowledge base path, and supported formats.
+Figure: Under **Settings → Features → File Search**, use **Index configuration** to set knowledge base paths, index depth, and supported formats.
 
 ### Find Files with a Sentence
 

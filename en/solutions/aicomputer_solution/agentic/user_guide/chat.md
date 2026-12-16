@@ -54,7 +54,7 @@ If the expert list is empty, click the refresh control in the list. If the exper
 
 ![Expert selection menu in the input area](../images/chat-expert-selector.png)
 
-Figure: Click the expert name in the input area to view available experts.
+Figure: Click the robot icon at the bottom left of the input area to view available experts.
 
 ### Temporarily Select Skills for the Next Message
 
