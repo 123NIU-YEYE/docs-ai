@@ -13,10 +13,10 @@ sidebar_position: 3
 
 # 应用软件栈
 
+## AI INFRA
+SpacemiT AI INFRA是面向进迭时空 K 系列芯片打造的 AI 基础推理平台。AI SDK 是AI INFRA平台的一部分。
+- [AI INFRA](ai-infra/index.md)
+
 ## AI SDK
-SpacemiT AI SDK是面向进迭时空 K 系列芯片打造的 AI 应用开发套件。它在保留原有多模态能力组件的基础上，进一步向上承接 Agent、AI Robot、AI Computer 等应用形态，提供统一的能力封装与接口接入方式.
+SpacemiT AI SDK是面向进迭时空 K 系列芯片打造的 AI 应用开发套件。它在保留原有多模态能力组件的基础上，进一步向上承接 Agent、AI Robot、AI Computer 等应用形态，提供统一的能力封装与接口接入方式。
 - [AI SDK](ai-sdk.md)
-- [LLM SDK](llmsdk.md)
-  > 临时版本，后续统一到AI SDK
-- [Speech SDK](speechsdk.md)
-  > 临时版本，后续统一到AI SDK
