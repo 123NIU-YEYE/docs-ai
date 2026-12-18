@@ -37,13 +37,6 @@ sidebar_position: 4
 - **本地存储**：File System Access API
 - **视觉能力**：Motion V、OGL
 
-### 依赖服务
-
-- **语音服务**：
-  [Speech SDK](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/bianbu/ai/speechsdk.md)
-- **大模型服务**：
-  [LLM SDK](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/bianbu/ai/llmsdk.md)
-
 ### 系统架构图
 
 ![启动应用](../static/yumeet-framework.png)

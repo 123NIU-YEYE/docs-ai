@@ -28,10 +28,6 @@ sidebar_position: 3
 
 知了基于以下核心技术构建：
 
-- **[LLM SDK](https://www.spacemit.com/community/document/info?lang=zh&nodepath=ai/application_tools/llmsdk.md)** - 大语言模型推理引擎
-  - 多轮对话
-  - 知识库问答
-
 - **前端框架**
   - Electron - 跨平台桌面应用框架
   - React + TypeScript - 用户界面
