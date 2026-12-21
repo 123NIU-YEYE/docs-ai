@@ -35,112 +35,775 @@ sidebar_position: 1
 
 **LLM** · 32 个模型
 
-| 模型 | threads | pp1k (t/s) | tg512@1k (t/s) | pp10k (t/s) | tg512@10k (t/s) |
-| --- | --- | --- | --- | --- | --- |
-| deepseek-r1-distill-qwen-1.5b-q4_0 | 8 | 334.76 | 20.46 | 122.29 | 10.18 |
-| Gemma4-E2B-IT-Q4_0 | 8 | 106.17 | 13.31 | 48.55 | 11.24 |
-| glm-edge-1.5b-chat-q4_0 | 8 | 450.4 | 22.13 | — | — |
-| HY-MT1.5-1.8B-Q4_K_M | 8 | 314.96 | 15.71 | 112.59 | 8.89 |
-| LFM2-24B-A2B-Q4_0 | 8 | 149.22 | 15.19 | 106.69 | 11.97 |
-| LFM2.5-1.2B-Instruct-Q4_0 | 8 | 656.69 | 29.89 | 305.99 | 22.33 |
-| LFM2.5-2.6B-Q4_0 | 8 | 300.95 | 13.98 | 177.57 | 11.54 |
-| LFM2.5-230M-Q4_0 | 8 | 2469.43 | 111.74 | 778.63 | 56.46 |
-| MiniCPM5-15B-A2.5B-Q4_K_M | 8 | 104.16 | 9.77 | 49.23 | 3.8 |
-| MiniCPM5-1B-Q4_0 | 8 | 541.53 | 33.72 | 150.44 | 19.35 |
-| MiniCPM5-2B-Q4_0 | 8 | 304.13 | 15.12 | 88.46 | 9.55 |
-| qwen2.5-0.5b-instruct-q4_0 | 8 | 1133.7 | 46.64 | 222.91 | 17.61 |
-| qwen2.5-1.5b-instruct-q4_0 | 8 | 334.75 | 20.51 | 122.38 | 10.18 |
-| qwen2.5-3b-instruct-q4_0 | 8 | 249.97 | 11.74 | 92.28 | 8.44 |
-| qwen2.5-7b-instruct-q4_0 | 8 | 127.21 | 5.49 | 55.97 | 4.01 |
-| Qwen3-0.6B-Q4_0 | 8 | 1212.46 | 34.64 | 254.97 | 13.01 |
-| Qwen3-0.6B-Q4_1 | 8 | 708.28 | 32.13 | 157.28 | 9.29 |
-| Qwen3-0.6B-Q4_K_M | 8 | 673.97 | 31.02 | 155.22 | 9.03 |
-| Qwen3-1.7B-Q8_0 | 8 | 249.87 | 11.58 | 111.71 | 6.69 |
-| Qwen3-30B-A3B-Instruct-2507-Q4_0 | 8 | 109.34 | 10.1 | 38.4 | 5.43 |
-| Qwen3-30B-A3B-Q4_0 | 8 | 112.19 | 10.09 | 38.55 | 5.43 |
-| Qwen3-4B-Q4_K_M | 8 | 142.31 | 7.43 | 50.5 | 4.18 |
-| Qwen3-8B-Q4_0 | 8 | 117.66 | 4.91 | 46.41 | 3.28 |
-| Qwen3-8B-Q4_K_M | 8 | 85.71 | 4.24 | 40.77 | 2.95 |
-| Qwen3.5-0.8B-Q4_0 | 8 | 1185.27 | 35 | 765.19 | 28.3 |
-| Qwen3.5-2B-Q4_0 | 8 | 663.48 | 15.64 | 528.49 | 13.63 |
-| Qwen3.5-35B-A3B-Q4_0 | 8 | 159.78 | 7.49 | 137.32 | 5.42 |
-| Qwen3.5-4B-Q4_0 | 8 | 260.95 | 7.58 | 205.15 | 6.23 |
-| Qwen3.6-35B-A3B-Q4_0 | 8 | 161.12 | 9.04 | 139.27 | 6.16 |
-| Qwen4-35B-A3B-Q4_0 | 8 | 87.68 | 7.02 | 54.51 | 5.61 |
-| SmallThinker-4B-A0.6B-Instruct.Q4_0 | 8 | 350.91 | 22.11 | 114.14 | 9.23 |
-| Spark-X2.6-4B-Q4_0 | 8 | 135.74 | 8.06 | 77.01 | 6.8 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>threads</th>
+      <th>pp1k (t/s)</th>
+      <th>tg512@1k (t/s)</th>
+      <th>pp10k (t/s)</th>
+      <th>tg512@10k (t/s)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>deepseek-r1-distill-qwen-1.5b-q4_0</td>
+      <td>8</td>
+      <td>334.76</td>
+      <td>20.46</td>
+      <td>122.29</td>
+      <td>10.18</td>
+    </tr>
+    <tr>
+      <td>Gemma4-E2B-IT-Q4_0</td>
+      <td>8</td>
+      <td>106.17</td>
+      <td>13.31</td>
+      <td>48.55</td>
+      <td>11.24</td>
+    </tr>
+    <tr>
+      <td>glm-edge-1.5b-chat-q4_0</td>
+      <td>8</td>
+      <td>450.4</td>
+      <td>22.13</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>HY-MT1.5-1.8B-Q4_K_M</td>
+      <td>8</td>
+      <td>314.96</td>
+      <td>15.71</td>
+      <td>112.59</td>
+      <td>8.89</td>
+    </tr>
+    <tr>
+      <td>LFM2-24B-A2B-Q4_0</td>
+      <td>8</td>
+      <td>149.22</td>
+      <td>15.19</td>
+      <td>106.69</td>
+      <td>11.97</td>
+    </tr>
+    <tr>
+      <td>LFM2.5-1.2B-Instruct-Q4_0</td>
+      <td>8</td>
+      <td>656.69</td>
+      <td>29.89</td>
+      <td>305.99</td>
+      <td>22.33</td>
+    </tr>
+    <tr>
+      <td>LFM2.5-2.6B-Q4_0</td>
+      <td>8</td>
+      <td>300.95</td>
+      <td>13.98</td>
+      <td>177.57</td>
+      <td>11.54</td>
+    </tr>
+    <tr>
+      <td>LFM2.5-230M-Q4_0</td>
+      <td>8</td>
+      <td>2469.43</td>
+      <td>111.74</td>
+      <td>778.63</td>
+      <td>56.46</td>
+    </tr>
+    <tr>
+      <td>MiniCPM5-15B-A2.5B-Q4_K_M</td>
+      <td>8</td>
+      <td>104.16</td>
+      <td>9.77</td>
+      <td>49.23</td>
+      <td>3.8</td>
+    </tr>
+    <tr>
+      <td>MiniCPM5-1B-Q4_0</td>
+      <td>8</td>
+      <td>541.53</td>
+      <td>33.72</td>
+      <td>150.44</td>
+      <td>19.35</td>
+    </tr>
+    <tr>
+      <td>MiniCPM5-2B-Q4_0</td>
+      <td>8</td>
+      <td>304.13</td>
+      <td>15.12</td>
+      <td>88.46</td>
+      <td>9.55</td>
+    </tr>
+    <tr>
+      <td>qwen2.5-0.5b-instruct-q4_0</td>
+      <td>8</td>
+      <td>1133.7</td>
+      <td>46.64</td>
+      <td>222.91</td>
+      <td>17.61</td>
+    </tr>
+    <tr>
+      <td>qwen2.5-1.5b-instruct-q4_0</td>
+      <td>8</td>
+      <td>334.75</td>
+      <td>20.51</td>
+      <td>122.38</td>
+      <td>10.18</td>
+    </tr>
+    <tr>
+      <td>qwen2.5-3b-instruct-q4_0</td>
+      <td>8</td>
+      <td>249.97</td>
+      <td>11.74</td>
+      <td>92.28</td>
+      <td>8.44</td>
+    </tr>
+    <tr>
+      <td>qwen2.5-7b-instruct-q4_0</td>
+      <td>8</td>
+      <td>127.21</td>
+      <td>5.49</td>
+      <td>55.97</td>
+      <td>4.01</td>
+    </tr>
+    <tr>
+      <td>Qwen3-0.6B-Q4_0</td>
+      <td>8</td>
+      <td>1212.46</td>
+      <td>34.64</td>
+      <td>254.97</td>
+      <td>13.01</td>
+    </tr>
+    <tr>
+      <td>Qwen3-0.6B-Q4_1</td>
+      <td>8</td>
+      <td>708.28</td>
+      <td>32.13</td>
+      <td>157.28</td>
+      <td>9.29</td>
+    </tr>
+    <tr>
+      <td>Qwen3-0.6B-Q4_K_M</td>
+      <td>8</td>
+      <td>673.97</td>
+      <td>31.02</td>
+      <td>155.22</td>
+      <td>9.03</td>
+    </tr>
+    <tr>
+      <td>Qwen3-1.7B-Q8_0</td>
+      <td>8</td>
+      <td>249.87</td>
+      <td>11.58</td>
+      <td>111.71</td>
+      <td>6.69</td>
+    </tr>
+    <tr>
+      <td>Qwen3-30B-A3B-Instruct-2507-Q4_0</td>
+      <td>8</td>
+      <td>109.34</td>
+      <td>10.1</td>
+      <td>38.4</td>
+      <td>5.43</td>
+    </tr>
+    <tr>
+      <td>Qwen3-30B-A3B-Q4_0</td>
+      <td>8</td>
+      <td>112.19</td>
+      <td>10.09</td>
+      <td>38.55</td>
+      <td>5.43</td>
+    </tr>
+    <tr>
+      <td>Qwen3-4B-Q4_K_M</td>
+      <td>8</td>
+      <td>142.31</td>
+      <td>7.43</td>
+      <td>50.5</td>
+      <td>4.18</td>
+    </tr>
+    <tr>
+      <td>Qwen3-8B-Q4_0</td>
+      <td>8</td>
+      <td>117.66</td>
+      <td>4.91</td>
+      <td>46.41</td>
+      <td>3.28</td>
+    </tr>
+    <tr>
+      <td>Qwen3-8B-Q4_K_M</td>
+      <td>8</td>
+      <td>85.71</td>
+      <td>4.24</td>
+      <td>40.77</td>
+      <td>2.95</td>
+    </tr>
+    <tr>
+      <td>Qwen3.5-0.8B-Q4_0</td>
+      <td>8</td>
+      <td>1185.27</td>
+      <td>35</td>
+      <td>765.19</td>
+      <td>28.3</td>
+    </tr>
+    <tr>
+      <td>Qwen3.5-2B-Q4_0</td>
+      <td>8</td>
+      <td>663.48</td>
+      <td>15.64</td>
+      <td>528.49</td>
+      <td>13.63</td>
+    </tr>
+    <tr>
+      <td>Qwen3.5-35B-A3B-Q4_0</td>
+      <td>8</td>
+      <td>159.78</td>
+      <td>7.49</td>
+      <td>137.32</td>
+      <td>5.42</td>
+    </tr>
+    <tr>
+      <td>Qwen3.5-4B-Q4_0</td>
+      <td>8</td>
+      <td>260.95</td>
+      <td>7.58</td>
+      <td>205.15</td>
+      <td>6.23</td>
+    </tr>
+    <tr>
+      <td>Qwen3.6-35B-A3B-Q4_0</td>
+      <td>8</td>
+      <td>161.12</td>
+      <td>9.04</td>
+      <td>139.27</td>
+      <td>6.16</td>
+    </tr>
+    <tr>
+      <td>Qwen4-35B-A3B-Q4_0</td>
+      <td>8</td>
+      <td>87.68</td>
+      <td>7.02</td>
+      <td>54.51</td>
+      <td>5.61</td>
+    </tr>
+    <tr>
+      <td>SmallThinker-4B-A0.6B-Instruct.Q4_0</td>
+      <td>8</td>
+      <td>350.91</td>
+      <td>22.11</td>
+      <td>114.14</td>
+      <td>9.23</td>
+    </tr>
+    <tr>
+      <td>Spark-X2.6-4B-Q4_0</td>
+      <td>8</td>
+      <td>135.74</td>
+      <td>8.06</td>
+      <td>77.01</td>
+      <td>6.8</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **VLM** · 13 个模型
 
-| 模型 | 耗时 (s) | threads | 分辨率 | preprocess_ms | encoder_ms | pp (t/s) | tg (t/s) | 服务端 TTFT (s) | vision_tokens | text_tokens | output_tokens |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Gemma4-E2B-IT-Q4_0 | 8.049 | 8 | 224×224 | 31.06 | 1111.23 | 110.16 | 13.59 | 3.41 | 225 | 25 | 64 |
-| LFM2.5-VL-1.6B-Q4_0 | 3.578 | 8 | 256×256 | 34.31 | 967.14 | 523.96 | 30.8 | 1.53 | 256 | 22 | 64 |
-| LFM2.5-VL-450M-Q4_0 | 1.223 | 8 | 256×256 | 37.59 | 281.89 | 1486.72 | 88.03 | 0.51 | 256 | 22 | 64 |
-| MiniCPM-OCR-1.0-Q4_0 | 2.669 | 8 | 448×448 | 15.46 | 939.06 | 397.1 | 79.11 | 1.65 | 252 | 22 | 82 |
-| MiniCPM-V-4.6-Q4_1 | 5.763 | 8 | 448×448 | 97.48 | 2434.82 | 317.74 | 29.64 | 3.64 | 320 | 31 | 64 |
-| OvisOCR2-Q4_0 | 2.441 | 8 | 768×768 | 7.96 | 89.98 | 305.34 | 41.22 | 0.4 | 76 | 17 | 85 |
-| PaddleOCR-VL-1.6-Q4_K_M | 2.356 | 8 | 1001×1001 | 11.78 | 833.03 | 829.65 | 65.87 | 1.07 | 168 | 15 | 86 |
-| Qwen3.5-0.8B-Q4_1 | 4.01 | 8 | 768×768 | 54.13 | 745.31 | 449.81 | 30.12 | 1.92 | 484 | 19 | 64 |
-| Qwen3.5-2B-Q4_1 | 8.059 | 8 | 768×768 | 50.88 | 1944.48 | 266.04 | 15.1 | 3.89 | 484 | 19 | 64 |
-| Qwen3.5-4B-Q4_1 | 14.271 | 8 | 768×768 | 50.19 | 1945.58 | 131.76 | 7.45 | 5.81 | 484 | 19 | 64 |
-| Qwen3.6-35B-A3B-Q4_0 | 13.612 | 8 | 768×768 | 50.59 | 2806.6 | 126.25 | 9.31 | 6.84 | 484 | 19 | 64 |
-| Qwen3VL-4B-Instruct-Q4_K_M | 14.013 | 8 | 768×768 | 50.39 | 2047.55 | 124.37 | 7.99 | 6.13 | 484 | 17 | 64 |
-| SmolVLM-256M-Instruct-Q8_0 | 0.859 | 8 | 512×512 | 68.66 | 275.01 | 886.38 | 51.27 | 0.53 | 128 | 34 | 18 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>耗时 (s)</th>
+      <th>threads</th>
+      <th>分辨率</th>
+      <th>preprocess_ms</th>
+      <th>encoder_ms</th>
+      <th>pp (t/s)</th>
+      <th>tg (t/s)</th>
+      <th>服务端 TTFT (s)</th>
+      <th>vision_tokens</th>
+      <th>text_tokens</th>
+      <th>output_tokens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gemma4-E2B-IT-Q4_0</td>
+      <td>8.049</td>
+      <td>8</td>
+      <td>224×224</td>
+      <td>31.06</td>
+      <td>1111.23</td>
+      <td>110.16</td>
+      <td>13.59</td>
+      <td>3.41</td>
+      <td>225</td>
+      <td>25</td>
+      <td>64</td>
+    </tr>
+    <tr>
+      <td>LFM2.5-VL-1.6B-Q4_0</td>
+      <td>3.578</td>
+      <td>8</td>
+      <td>256×256</td>
+      <td>34.31</td>
+      <td>967.14</td>
+      <td>523.96</td>
+      <td>30.8</td>
+      <td>1.53</td>
+      <td>256</td>
+      <td>22</td>
+      <td>64</td>
+    </tr>
+    <tr>
+      <td>LFM2.5-VL-450M-Q4_0</td>
+      <td>1.223</td>
+      <td>8</td>
+      <td>256×256</td>
+      <td>37.59</td>
+      <td>281.89</td>
+      <td>1486.72</td>
+      <td>88.03</td>
+      <td>0.51</td>
+      <td>256</td>
+      <td>22</td>
+      <td>64</td>
+    </tr>
+    <tr>
+      <td>MiniCPM-OCR-1.0-Q4_0</td>
+      <td>2.669</td>
+      <td>8</td>
+      <td>448×448</td>
+      <td>15.46</td>
+      <td>939.06</td>
+      <td>397.1</td>
+      <td>79.11</td>
+      <td>1.65</td>
+      <td>252</td>
+      <td>22</td>
+      <td>82</td>
+    </tr>
+    <tr>
+      <td>MiniCPM-V-4.6-Q4_1</td>
+      <td>5.763</td>
+      <td>8</td>
+      <td>448×448</td>
+      <td>97.48</td>
+      <td>2434.82</td>
+      <td>317.74</td>
+      <td>29.64</td>
+      <td>3.64</td>
+      <td>320</td>
+      <td>31</td>
+      <td>64</td>
+    </tr>
+    <tr>
+      <td>OvisOCR2-Q4_0</td>
+      <td>2.441</td>
+      <td>8</td>
+      <td>768×768</td>
+      <td>7.96</td>
+      <td>89.98</td>
+      <td>305.34</td>
+      <td>41.22</td>
+      <td>0.4</td>
+      <td>76</td>
+      <td>17</td>
+      <td>85</td>
+    </tr>
+    <tr>
+      <td>PaddleOCR-VL-1.6-Q4_K_M</td>
+      <td>2.356</td>
+      <td>8</td>
+      <td>1001×1001</td>
+      <td>11.78</td>
+      <td>833.03</td>
+      <td>829.65</td>
+      <td>65.87</td>
+      <td>1.07</td>
+      <td>168</td>
+      <td>15</td>
+      <td>86</td>
+    </tr>
+    <tr>
+      <td>Qwen3.5-0.8B-Q4_1</td>
+      <td>4.01</td>
+      <td>8</td>
+      <td>768×768</td>
+      <td>54.13</td>
+      <td>745.31</td>
+      <td>449.81</td>
+      <td>30.12</td>
+      <td>1.92</td>
+      <td>484</td>
+      <td>19</td>
+      <td>64</td>
+    </tr>
+    <tr>
+      <td>Qwen3.5-2B-Q4_1</td>
+      <td>8.059</td>
+      <td>8</td>
+      <td>768×768</td>
+      <td>50.88</td>
+      <td>1944.48</td>
+      <td>266.04</td>
+      <td>15.1</td>
+      <td>3.89</td>
+      <td>484</td>
+      <td>19</td>
+      <td>64</td>
+    </tr>
+    <tr>
+      <td>Qwen3.5-4B-Q4_1</td>
+      <td>14.271</td>
+      <td>8</td>
+      <td>768×768</td>
+      <td>50.19</td>
+      <td>1945.58</td>
+      <td>131.76</td>
+      <td>7.45</td>
+      <td>5.81</td>
+      <td>484</td>
+      <td>19</td>
+      <td>64</td>
+    </tr>
+    <tr>
+      <td>Qwen3.6-35B-A3B-Q4_0</td>
+      <td>13.612</td>
+      <td>8</td>
+      <td>768×768</td>
+      <td>50.59</td>
+      <td>2806.6</td>
+      <td>126.25</td>
+      <td>9.31</td>
+      <td>6.84</td>
+      <td>484</td>
+      <td>19</td>
+      <td>64</td>
+    </tr>
+    <tr>
+      <td>Qwen3VL-4B-Instruct-Q4_K_M</td>
+      <td>14.013</td>
+      <td>8</td>
+      <td>768×768</td>
+      <td>50.39</td>
+      <td>2047.55</td>
+      <td>124.37</td>
+      <td>7.99</td>
+      <td>6.13</td>
+      <td>484</td>
+      <td>17</td>
+      <td>64</td>
+    </tr>
+    <tr>
+      <td>SmolVLM-256M-Instruct-Q8_0</td>
+      <td>0.859</td>
+      <td>8</td>
+      <td>512×512</td>
+      <td>68.66</td>
+      <td>275.01</td>
+      <td>886.38</td>
+      <td>51.27</td>
+      <td>0.53</td>
+      <td>128</td>
+      <td>34</td>
+      <td>18</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **ASR** · 5 个模型
 
-| 模型 | 耗时 (s) | threads | 音频长度 (s) | preprocess_ms | encoder_ms | pp (t/s) | tg (t/s) | 服务端 TTFT (s) | audio_tokens | text_tokens | output_tokens | rtf |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fun-ASR-Nano-2512-Q4_K_M | 0.404 | 8 | 2.32 | 7.6 | 89.2 | 367.11 | 43.76 | 0.24 | 39 | 15 | 8 | 0.174 |
-| Gemma4-ASR-E2B-Q4_0 | 0.866 | 8 | 2.32 | 1.39 | 187.53 | 293.16 | 16.75 | 0.45 | 58 | 18 | 8 | 0.373 |
-| Qwen3-ASR-0.6B-Q4_0-IMAT | 0.388 | 8 | 2.32 | 1.42 | 63.84 | 435.33 | 51.19 | 0.17 | 30 | 17 | 12 | 0.167 |
-| Qwen3-ASR-0.6B-Q8_0 | 0.508 | 8 | 2.32 | 1.56 | 62.16 | 356.68 | 35.27 | 0.2 | 30 | 17 | 12 | 0.218 |
-| Qwen3-ASR-1.7B-Q8_0 | 1.087 | 8 | 2.32 | 1.54 | 81.97 | 150.57 | 13.02 | 0.4 | 30 | 17 | 10 | 0.468 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>耗时 (s)</th>
+      <th>threads</th>
+      <th>音频长度 (s)</th>
+      <th>preprocess_ms</th>
+      <th>encoder_ms</th>
+      <th>pp (t/s)</th>
+      <th>tg (t/s)</th>
+      <th>服务端 TTFT (s)</th>
+      <th>audio_tokens</th>
+      <th>text_tokens</th>
+      <th>output_tokens</th>
+      <th>rtf</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fun-ASR-Nano-2512-Q4_K_M</td>
+      <td>0.404</td>
+      <td>8</td>
+      <td>2.32</td>
+      <td>7.6</td>
+      <td>89.2</td>
+      <td>367.11</td>
+      <td>43.76</td>
+      <td>0.24</td>
+      <td>39</td>
+      <td>15</td>
+      <td>8</td>
+      <td>0.174</td>
+    </tr>
+    <tr>
+      <td>Gemma4-ASR-E2B-Q4_0</td>
+      <td>0.866</td>
+      <td>8</td>
+      <td>2.32</td>
+      <td>1.39</td>
+      <td>187.53</td>
+      <td>293.16</td>
+      <td>16.75</td>
+      <td>0.45</td>
+      <td>58</td>
+      <td>18</td>
+      <td>8</td>
+      <td>0.373</td>
+    </tr>
+    <tr>
+      <td>Qwen3-ASR-0.6B-Q4_0-IMAT</td>
+      <td>0.388</td>
+      <td>8</td>
+      <td>2.32</td>
+      <td>1.42</td>
+      <td>63.84</td>
+      <td>435.33</td>
+      <td>51.19</td>
+      <td>0.17</td>
+      <td>30</td>
+      <td>17</td>
+      <td>12</td>
+      <td>0.167</td>
+    </tr>
+    <tr>
+      <td>Qwen3-ASR-0.6B-Q8_0</td>
+      <td>0.508</td>
+      <td>8</td>
+      <td>2.32</td>
+      <td>1.56</td>
+      <td>62.16</td>
+      <td>356.68</td>
+      <td>35.27</td>
+      <td>0.2</td>
+      <td>30</td>
+      <td>17</td>
+      <td>12</td>
+      <td>0.218</td>
+    </tr>
+    <tr>
+      <td>Qwen3-ASR-1.7B-Q8_0</td>
+      <td>1.087</td>
+      <td>8</td>
+      <td>2.32</td>
+      <td>1.54</td>
+      <td>81.97</td>
+      <td>150.57</td>
+      <td>13.02</td>
+      <td>0.4</td>
+      <td>30</td>
+      <td>17</td>
+      <td>10</td>
+      <td>0.468</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **TTS** · 2 个模型
 
-| 模型 | 耗时 (s) | threads | fps (frames/s) | rtf | audio_s (s) | frames |
-| --- | --- | --- | --- | --- | --- | --- |
-| Fun-CosyVoice3-0.5B-2512 | 2.476 | 4 | 31.5 | 0.794 | 3.12 | 78 |
-| Qwen3-TTS-12Hz-0.6B-Base | 2.64 | 4 | 17.78 | 0.825 | 3.2 | 40 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>耗时 (s)</th>
+      <th>threads</th>
+      <th>fps (frames/s)</th>
+      <th>rtf</th>
+      <th>audio_s (s)</th>
+      <th>frames</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Fun-CosyVoice3-0.5B-2512</td>
+      <td>2.476</td>
+      <td>4</td>
+      <td>31.5</td>
+      <td>0.794</td>
+      <td>3.12</td>
+      <td>78</td>
+    </tr>
+    <tr>
+      <td>Qwen3-TTS-12Hz-0.6B-Base</td>
+      <td>2.64</td>
+      <td>4</td>
+      <td>17.78</td>
+      <td>0.825</td>
+      <td>3.2</td>
+      <td>40</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **Embed** · 7 个模型
 
-| 模型 | threads | pp512 (t/s) |
-| --- | --- | --- |
-| Bge-Small-En-V1.5-Q4_K_M | 8 | 8873.09 |
-| Bge-Small-Zh-V1.5-Q4_K_M | 8 | 27971.32 |
-| Jina-Embeddings-V5-Text-Small-Retrieval-Q4_K_M | 8 | 1728.41 |
-| Nomic-Embed-Text-V2-Moe-Q4_0 | 8 | 3885.78 |
-| piccolo-large-zh-v2-q4_0 | 8 | 1487.64 |
-| Qwen3-Embedding-0.6B-Q4_0 | 8 | 1639.62 |
-| Qwen3-Embedding-0.6B-Q8_0 | 8 | 1742.5 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>threads</th>
+      <th>pp512 (t/s)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Bge-Small-En-V1.5-Q4_K_M</td>
+      <td>8</td>
+      <td>8873.09</td>
+    </tr>
+    <tr>
+      <td>Bge-Small-Zh-V1.5-Q4_K_M</td>
+      <td>8</td>
+      <td>27971.32</td>
+    </tr>
+    <tr>
+      <td>Jina-Embeddings-V5-Text-Small-Retrieval-Q4_K_M</td>
+      <td>8</td>
+      <td>1728.41</td>
+    </tr>
+    <tr>
+      <td>Nomic-Embed-Text-V2-Moe-Q4_0</td>
+      <td>8</td>
+      <td>3885.78</td>
+    </tr>
+    <tr>
+      <td>piccolo-large-zh-v2-q4_0</td>
+      <td>8</td>
+      <td>1487.64</td>
+    </tr>
+    <tr>
+      <td>Qwen3-Embedding-0.6B-Q4_0</td>
+      <td>8</td>
+      <td>1639.62</td>
+    </tr>
+    <tr>
+      <td>Qwen3-Embedding-0.6B-Q8_0</td>
+      <td>8</td>
+      <td>1742.5</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **Rerank** · 2 个模型
 
-| 模型 | threads | pp512 (t/s) |
-| --- | --- | --- |
-| Bge-Reranker-V2-M3-Q4_0 | 8 | 1493.25 |
-| Qwen3-Reranker-0.6B-Q4_0 | 8 | 1650.09 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>threads</th>
+      <th>pp512 (t/s)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Bge-Reranker-V2-M3-Q4_0</td>
+      <td>8</td>
+      <td>1493.25</td>
+    </tr>
+    <tr>
+      <td>Qwen3-Reranker-0.6B-Q4_0</td>
+      <td>8</td>
+      <td>1650.09</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **Intent** · 1 个模型
 
-| 模型 | threads | pp512 (t/s) |
-| --- | --- | --- |
-| Kev-0.8B-Q8_0 | 8 | 407.03 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>threads</th>
+      <th>pp512 (t/s)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Kev-0.8B-Q8_0</td>
+      <td>8</td>
+      <td>407.03</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **VL Embed** · 1 个模型
 
-| 模型 | 耗时 (s) | threads | pp (t/s) | preprocess_ms | encoder_ms | vision_tokens | text_tokens |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Qwen3-VL-Embedding-2B-Q4_0 | 1.557 | 8 | 445.38 | 58.07 | 890.65 | 256 | 3 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>耗时 (s)</th>
+      <th>threads</th>
+      <th>pp (t/s)</th>
+      <th>preprocess_ms</th>
+      <th>encoder_ms</th>
+      <th>vision_tokens</th>
+      <th>text_tokens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Qwen3-VL-Embedding-2B-Q4_0</td>
+      <td>1.557</td>
+      <td>8</td>
+      <td>445.38</td>
+      <td>58.07</td>
+      <td>890.65</td>
+      <td>256</td>
+      <td>3</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **VL Rerank** · 1 个模型
 
-| 模型 | 耗时 (s) | threads | pp (t/s) | preprocess_ms | encoder_ms | vision_tokens | text_tokens |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Qwen3-VL-Reranker-2B-Q4_0 | 2.419 | 8 | 420.1 | 60.87 | 894.39 | 256 | 349 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>耗时 (s)</th>
+      <th>threads</th>
+      <th>pp (t/s)</th>
+      <th>preprocess_ms</th>
+      <th>encoder_ms</th>
+      <th>vision_tokens</th>
+      <th>text_tokens</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Qwen3-VL-Reranker-2B-Q4_0</td>
+      <td>2.419</td>
+      <td>8</td>
+      <td>420.1</td>
+      <td>60.87</td>
+      <td>894.39</td>
+      <td>256</td>
+      <td>349</td>
+    </tr>
+  </tbody>
+</table>
+
 
 ### EP · 4 线程
 
@@ -148,144 +811,1043 @@ sidebar_position: 1
 
 **视觉** · 109 个模型
 
-| 模型 | 数据类型 | 输入规格 | 加载 (ms) | 推理 (ms) | 吞吐 |
-| --- | --- | --- | ---: | ---: | ---: |
-| 2d106det | FP32 | 1×3×192×192 | 78.5 | 6.6113 | 151.26 FPS |
-| adaface_ir101_webface12m_merged.dynq | INT8 动态 | 1×3×112×112 | 289.1 | 120.846 | 8.27 FPS |
-| arcface_mobilefacenet_cut.q | INT8 静态 | 1×3×112×112 | 270.9 | 2.8981 | 345.05 FPS |
-| avtrack_deit_depth4.q | INT8 静态 | 1×3×128×128（2 个） | 308.8 | 6.7838 | 147.41 次/秒 |
-| avtrack_deit_depth6.q | INT8 静态 | 1×3×128×128（2 个） | 400.8 | 9.4974 | 105.29 次/秒 |
-| BANet 2D Small | INT8 静态 | 2×3×512×640 | 2510.2 | 118.6215 | 8.43 对/秒 |
-| clip_text | FP32 | 4×77 | 1767.9 | 248.2538 | 4.03 次/秒 |
-| cosplace_resnet50_512.q | INT8 静态 | 1×3×512×512 | 517.9 | 32.1918 | 31.06 FPS |
-| deimv2m.fp16 | FP16 | 1×3×640×640（2 个） | 1368.5 | 252.466 | 3.96 FPS |
-| deimv2n.fp16 | FP16 | 1×3×640×640（2 个） | 574.5 | 38.839 | 25.75 FPS |
-| deimv2s.fp16 | FP16 | 1×3×640×640（2 个） | 1306.4 | 188.5717 | 5.30 FPS |
-| det_10g.q | INT8 静态 | 1×3×640×640 | 512.9 | 28.0543 | 35.65 FPS |
-| det_10g_fixed.q | INT8 静态 | 1×3×640×640 | 273.0 | 20.3107 | 49.24 FPS |
-| efficientnet_v1_b0.fp16 | FP16 | 1×3×224×224 | 111.8 | 11.8797 | 84.18 FPS |
-| efficientnet_v1_b0.q | INT8 静态 | 1×3×224×224 | 585.2 | 9.0387 | 110.64 FPS |
-| efficientnet_v1_b1.fp16 | FP16 | 1×3×224×224 | 148.5 | 17.1817 | 58.20 FPS |
-| efficientnet_v1_b1.q | INT8 静态 | 1×3×224×224 | 794.6 | 13.6034 | 73.51 FPS |
-| efficientnet_v2_s.fp16 | FP16 | 1×3×224×224 | 238.8 | 25.9584 | 38.52 FPS |
-| efficientnet_v2_s.q | INT8 静态 | 1×3×224×224 | 1409.2 | 12.4675 | 80.21 FPS |
-| emotion_lstm_affwild2_final.q | INT8 静态 | 1×10×512 | 40.8 | 9.2577 | 108.02 次/秒 |
-| emotion_resnet50_features.dynq | INT8 动态 | 1×3×224×224 | 118.3 | 58.667 | 17.05 FPS |
-| emotion_resnet50_final.q | INT8 静态 | 1×3×224×224 | 263.2 | 7.2232 | 138.44 FPS |
-| genderage.q | INT8 静态 | 1×3×96×96 | 128.9 | 0.5315 | 1881.47 FPS |
-| image_encoder.fp16 | FP16 | 1×3×256×256 | 604.1 | 71.7231 | 13.94 FPS |
-| lightglue_for_superpoint_512_depth1.fp16 | FP16 | 2×512×2（2 个） | — | — | — |
-| lightglue_for_superpoint_512_depth9.fp16 | FP16 | 2×512×2（2 个） | — | — | — |
-| mixformer_v2.q | INT8 静态 | 1×3×112×112（3 个） | 427.0 | 19.1442 | 52.24 次/秒 |
-| mobileclip.q | INT8 静态 | 1×77 | 840.9 | 23.6917 | 42.21 次/秒 |
-| mobilenet_v1.q | INT8 静态 | 1×3×224×224 | 138.9 | 2.0965 | 476.99 FPS |
-| mobilenet_v2.q | INT8 静态 | 1×3×224×224 | 225.5 | 2.3553 | 424.57 FPS |
-| mobilenet_v3_large.fp16 | FP16 | 1×3×224×224 | 93.5 | 5.7967 | 172.51 FPS |
-| mobilenet_v3_small.fp16 | FP16 | 1×3×224×224 | 80.4 | 3.0801 | 324.66 FPS |
-| mobilesam_decoder_sim.dynq | INT8 动态 | 1×256×28×28（5 个） | 316.3 | 18.6684 | 53.57 次/秒 |
-| mobilesam_encoder_tiny_sim.fp16 | FP16 | 1×3×448×448 | 160.4 | 60.0042 | 16.67 FPS |
-| mobileseg_mobilenetv2_cityscapes_1024x512.q | INT8 静态 | 1×3×512×1024 | 627.3 | 26.8974 | 37.18 FPS |
-| nanotrack_backbone1 | FP32 | 1×3×127×127 | 60.5 | 2.9118 | 343.43 FPS |
-| nanotrack_backbone2.q | INT8 静态 | 1×3×255×255 | 126.1 | 2.3099 | 432.92 FPS |
-| nanotrack_head.q | INT8 静态 | 1×96×8×8（2 个） | 125.8 | 0.4176 | 2394.64 次/秒 |
-| ocsort_yoloxs_sim.fp32 | FP32 | 1×3×608×1088 | 156.8 | 497.6131 | 2.01 FPS |
-| PP-OCRv6_small_det_640x640.fp16 | FP16 | 1×3×640×640 | 93.1 | 65.496 | 15.27 FPS |
-| PP-OCRv6_small_rec_48x320.dynq | INT8 动态 | 1×3×48×320 | 119.2 | 16.2277 | 61.62 FPS |
-| PP-OCRv6_tiny_det_640x640.fp16 | FP16 | 1×3×640×640 | 83.9 | 33.5612 | 29.80 FPS |
-| PP-OCRv6_tiny_rec_48x320.dynq | INT8 动态 | 1×3×48×320 | 64.8 | 4.3594 | 229.39 FPS |
-| pp_liteseg.q | INT8 静态 | 1×3×512×1024 | 719.8 | 154.4309 | 6.48 FPS |
-| resnet18.q | INT8 静态 | 1×3×224×224 | 107.6 | 3.0017 | 333.14 FPS |
-| resnet50.b4.q | INT8 静态 | 4×3×224×224 | 210.6 | 23.1689 | 172.65 图/秒 |
-| resnet50.fp16 | FP16 | 1×3×224×224 | 150.3 | 14.794 | 67.59 FPS |
-| resnet50.q | INT8 静态 | 1×3×224×224 | 258.9 | 7.3513 | 136.03 FPS |
-| rfdetr-medium.fp16 | FP16 | 1×3×576×576 | 777.2 | 133.3807 | 7.50 FPS |
-| rfdetr-nano.fp16 | FP16 | 1×3×384×384 | 657.7 | 48.8772 | 20.46 FPS |
-| rfdetr-small.fp16 | FP16 | 1×3×512×512 | 715.3 | 86.7667 | 11.53 FPS |
-| rtdetr_r18.fp16 | FP16 | 1×3×640×640（2 个） | 531.9 | 78.8675 | 12.68 FPS |
-| rtdetrv2_s.fp16 | FP16 | 1×3×640×640（2 个） | 513.6 | 79.3641 | 12.60 FPS |
-| rtmpose_m.fp16 | FP16 | 1×3×256×192 | 246.7 | 12.3374 | 81.05 FPS |
-| rtmpose_s.fp16 | FP16 | 1×3×256×192 | 164.4 | 7.086 | 141.12 FPS |
-| siglip2_text_encoder.dynq | INT8 动态 | 1×64 | 4660.3 | 38.4899 | 25.98 次/秒 |
-| siglip2_vision_encoder_fp16_proj.dynq | INT8 动态 | 1×3×224×224 | 990.2 | 69.8554 | 14.32 FPS |
-| stgcn.dynq | INT8 动态 | 1×3×30×14（2 个） | 207.4 | 55.22 | 18.11 次/秒 |
-| stgcn.fp32 | FP32 | 1×3×30×14（2 个） | 210.5 | 374.9583 | 2.67 次/秒 |
-| superpoint_512x512_top512_batch1 | FP32 | 1×1×512×512 | 70.0 | 553.7266 | 1.81 FPS |
-| superpoint_512x512_top512_batch1.q | INT8 静态 | 1×1×512×512 | 116.0 | 35.337 | 28.30 FPS |
-| text_encoder | FP32 | 1×77 | 2187.4 | 157.7542 | 6.34 次/秒 |
-| vit_b_16.fp16 | FP16 | 1×3×224×224 | 390.7 | 46.1521 | 21.67 FPS |
-| vit_b_16.q | INT8 静态 | 1×3×224×224 | 617.4 | 33.8725 | 29.52 FPS |
-| w600k_r50.q | INT8 静态 | 1×3×112×112 | 468.3 | 16.0292 | 62.39 FPS |
-| yolo11m.q | INT8 静态 | 1×3×640×640 | 1123.0 | 61.0085 | 16.39 FPS |
-| yolo11n.q | INT8 静态 | 1×3×640×640 | 780.6 | 15.6459 | 63.91 FPS |
-| yolo11s.q | INT8 静态 | 1×3×640×640 | 796.0 | 26.944 | 37.11 FPS |
-| yolo12m.q | INT8 静态 | 1×3×640×640 | 1530.8 | 107.9036 | 9.27 FPS |
-| yolo12n.q | INT8 静态 | 1×3×640×640 | 1353.5 | 31.8668 | 31.38 FPS |
-| yolo12s.q | INT8 静态 | 1×3×640×640 | 1365.4 | 56.4434 | 17.72 FPS |
-| yolo26m-depth.fp16 | FP16 | 1×3×768×768 | 362.1 | 149.9383 | 6.67 FPS |
-| yolo26m-seg.fp16 | FP16 | 1×3×640×640 | 432.5 | 135.6237 | 7.37 FPS |
-| yolo26m-sem.fp16 | FP16 | 1×3×512×1024 | 139.1 | 122.4969 | 8.16 FPS |
-| yolo26m.q | INT8 静态 | 1×3×640×640 | 2209.8 | 72.0573 | 13.88 FPS |
-| yolo26n-depth.fp16 | FP16 | 1×3×768×768 | 253.9 | 56.2354 | 17.78 FPS |
-| yolo26n-seg.fp16 | FP16 | 1×3×640×640 | 305.0 | 27.4208 | 36.47 FPS |
-| yolo26n-sem.fp16 | FP16 | 1×3×512×1024 | 93.4 | 46.2331 | 21.63 FPS |
-| yolo26n.q | INT8 静态 | 1×3×640×640 | 1843.9 | 20.9367 | 47.76 FPS |
-| yolo26s-depth.fp16 | FP16 | 1×3×768×768 | 290.1 | 82.2036 | 12.16 FPS |
-| yolo26s-seg.fp16 | FP16 | 1×3×640×640 | 341.3 | 54.5761 | 18.32 FPS |
-| yolo26s-sem.fp16 | FP16 | 1×3×512×1024 | 107.4 | 65.0104 | 15.38 FPS |
-| yolo26s.q | INT8 静态 | 1×3×640×640 | 1925.9 | 34.2574 | 29.19 FPS |
-| yoloe-v8s-seg.dynq | INT8 动态 | 1×3×640×640（2 个） | 267.6 | 606.6079 | 1.65 FPS |
-| yoloe26n_text_sim.fp16 | FP16 | 1×77 | 697.1 | 15.3364 | 65.20 次/秒 |
-| yoloe26n_vp_det_sim.fp16 | FP16 | 1×3×640×640（2 个） | 159.1 | 27.5506 | 36.30 FPS |
-| yoloe26n_vpe_sim.fp16 | FP16 | — | — | — | — |
-| yolop-288-512-sim.q | INT8 静态 | 1×3×288×512 | 1176.2 | 67.7056 | 14.77 FPS |
-| yolopv2_288x512_sim.q | INT8 静态 | 1×3×288×512 | 1317.6 | 63.1532 | 15.83 FPS |
-| yolov5_gesture.q | INT8 静态 | 1×3×640×640 | 410.9 | 20.6009 | 48.54 FPS |
-| yolov5n-face_cut.q | INT8 静态 | 1×3×640×640 | 781.5 | 23.0719 | 43.34 FPS |
-| yolov5n.q | INT8 静态 | 1×3×640×640 | 626.3 | 14.5653 | 68.66 FPS |
-| yolov5s.q | INT8 静态 | 1×3×640×640 | 636.7 | 24.2083 | 41.31 FPS |
-| yolov8_fire.q | INT8 静态 | 1×3×640×640 | 506.6 | 24.1966 | 41.33 FPS |
-| yolov8m-pose.q | INT8 静态 | 1×3×640×640 | 883.6 | 51.0304 | 19.60 FPS |
-| yolov8m-seg.q | INT8 静态 | 1×3×640×640 | 897.3 | 59.0153 | 16.94 FPS |
-| yolov8m.q | INT8 静态 | 1×3×640×640 | 787.2 | 48.6478 | 20.56 FPS |
-| yolov8m_no_dfl.q | INT8 静态 | 1×3×640×640 | 774.7 | 47.7015 | 20.96 FPS |
-| yolov8n-pose.q | INT8 静态 | 1×3×640×640 | 635.0 | 15.5926 | 64.13 FPS |
-| yolov8n-seg.q | INT8 静态 | 1×3×640×640 | 646.8 | 16.615 | 60.19 FPS |
-| yolov8n.q | INT8 静态 | 1×3×640×640 | 543.0 | 14.0696 | 71.08 FPS |
-| yolov8n_no_dfl.q | INT8 静态 | 1×3×640×640 | 533.7 | 12.7707 | 78.30 FPS |
-| yolov8s-pose.q | INT8 静态 | 1×3×640×640 | 642.2 | 27.2614 | 36.68 FPS |
-| yolov8s-seg.q | INT8 静态 | 1×3×640×640 | 652.3 | 30.5863 | 32.69 FPS |
-| yolov8s-worldv2.dynq | INT8 动态 | 1×3×640×640（2 个） | 299.6 | 557.8269 | 1.79 FPS |
-| yolov8s.q | INT8 静态 | 1×3×640×640 | 549.6 | 25.0844 | 39.87 FPS |
-| yolov8s_no_dfl.q | INT8 静态 | 1×3×640×640 | 539.7 | 23.9148 | 41.82 FPS |
-| yolov8x.fp16 | FP16 | 1×3×960×960 | 358.5 | 466.9399 | 2.14 FPS |
-| yolov8x.q | INT8 静态 | 1×3×960×960 | 1072.0 | 260.6134 | 3.84 FPS |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>数据类型</th>
+      <th>输入规格</th>
+      <th>加载 (ms)</th>
+      <th>推理 (ms)</th>
+      <th>吞吐</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2d106det</td>
+      <td>FP32</td>
+      <td>1×3×192×192</td>
+      <td>78.5</td>
+      <td>6.6113</td>
+      <td>151.26 FPS</td>
+    </tr>
+    <tr>
+      <td>adaface_ir101_webface12m_merged.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×112×112</td>
+      <td>289.1</td>
+      <td>120.846</td>
+      <td>8.27 FPS</td>
+    </tr>
+    <tr>
+      <td>arcface_mobilefacenet_cut.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×112×112</td>
+      <td>270.9</td>
+      <td>2.8981</td>
+      <td>345.05 FPS</td>
+    </tr>
+    <tr>
+      <td>avtrack_deit_depth4.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×128×128（2 个）</td>
+      <td>308.8</td>
+      <td>6.7838</td>
+      <td>147.41 次/秒</td>
+    </tr>
+    <tr>
+      <td>avtrack_deit_depth6.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×128×128（2 个）</td>
+      <td>400.8</td>
+      <td>9.4974</td>
+      <td>105.29 次/秒</td>
+    </tr>
+    <tr>
+      <td>BANet 2D Small</td>
+      <td>INT8 静态</td>
+      <td>2×3×512×640</td>
+      <td>2510.2</td>
+      <td>118.6215</td>
+      <td>8.43 对/秒</td>
+    </tr>
+    <tr>
+      <td>clip_text</td>
+      <td>FP32</td>
+      <td>4×77</td>
+      <td>1767.9</td>
+      <td>248.2538</td>
+      <td>4.03 次/秒</td>
+    </tr>
+    <tr>
+      <td>cosplace_resnet50_512.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×512×512</td>
+      <td>517.9</td>
+      <td>32.1918</td>
+      <td>31.06 FPS</td>
+    </tr>
+    <tr>
+      <td>deimv2m.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>1368.5</td>
+      <td>252.466</td>
+      <td>3.96 FPS</td>
+    </tr>
+    <tr>
+      <td>deimv2n.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>574.5</td>
+      <td>38.839</td>
+      <td>25.75 FPS</td>
+    </tr>
+    <tr>
+      <td>deimv2s.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>1306.4</td>
+      <td>188.5717</td>
+      <td>5.30 FPS</td>
+    </tr>
+    <tr>
+      <td>det_10g.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>512.9</td>
+      <td>28.0543</td>
+      <td>35.65 FPS</td>
+    </tr>
+    <tr>
+      <td>det_10g_fixed.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>273.0</td>
+      <td>20.3107</td>
+      <td>49.24 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v1_b0.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>111.8</td>
+      <td>11.8797</td>
+      <td>84.18 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v1_b0.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>585.2</td>
+      <td>9.0387</td>
+      <td>110.64 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v1_b1.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>148.5</td>
+      <td>17.1817</td>
+      <td>58.20 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v1_b1.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>794.6</td>
+      <td>13.6034</td>
+      <td>73.51 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v2_s.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>238.8</td>
+      <td>25.9584</td>
+      <td>38.52 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v2_s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>1409.2</td>
+      <td>12.4675</td>
+      <td>80.21 FPS</td>
+    </tr>
+    <tr>
+      <td>emotion_lstm_affwild2_final.q</td>
+      <td>INT8 静态</td>
+      <td>1×10×512</td>
+      <td>40.8</td>
+      <td>9.2577</td>
+      <td>108.02 次/秒</td>
+    </tr>
+    <tr>
+      <td>emotion_resnet50_features.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×224×224</td>
+      <td>118.3</td>
+      <td>58.667</td>
+      <td>17.05 FPS</td>
+    </tr>
+    <tr>
+      <td>emotion_resnet50_final.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>263.2</td>
+      <td>7.2232</td>
+      <td>138.44 FPS</td>
+    </tr>
+    <tr>
+      <td>genderage.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×96×96</td>
+      <td>128.9</td>
+      <td>0.5315</td>
+      <td>1881.47 FPS</td>
+    </tr>
+    <tr>
+      <td>image_encoder.fp16</td>
+      <td>FP16</td>
+      <td>1×3×256×256</td>
+      <td>604.1</td>
+      <td>71.7231</td>
+      <td>13.94 FPS</td>
+    </tr>
+    <tr>
+      <td>lightglue_for_superpoint_512_depth1.fp16</td>
+      <td>FP16</td>
+      <td>2×512×2（2 个）</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>lightglue_for_superpoint_512_depth9.fp16</td>
+      <td>FP16</td>
+      <td>2×512×2（2 个）</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>mixformer_v2.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×112×112（3 个）</td>
+      <td>427.0</td>
+      <td>19.1442</td>
+      <td>52.24 次/秒</td>
+    </tr>
+    <tr>
+      <td>mobileclip.q</td>
+      <td>INT8 静态</td>
+      <td>1×77</td>
+      <td>840.9</td>
+      <td>23.6917</td>
+      <td>42.21 次/秒</td>
+    </tr>
+    <tr>
+      <td>mobilenet_v1.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>138.9</td>
+      <td>2.0965</td>
+      <td>476.99 FPS</td>
+    </tr>
+    <tr>
+      <td>mobilenet_v2.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>225.5</td>
+      <td>2.3553</td>
+      <td>424.57 FPS</td>
+    </tr>
+    <tr>
+      <td>mobilenet_v3_large.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>93.5</td>
+      <td>5.7967</td>
+      <td>172.51 FPS</td>
+    </tr>
+    <tr>
+      <td>mobilenet_v3_small.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>80.4</td>
+      <td>3.0801</td>
+      <td>324.66 FPS</td>
+    </tr>
+    <tr>
+      <td>mobilesam_decoder_sim.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×256×28×28（5 个）</td>
+      <td>316.3</td>
+      <td>18.6684</td>
+      <td>53.57 次/秒</td>
+    </tr>
+    <tr>
+      <td>mobilesam_encoder_tiny_sim.fp16</td>
+      <td>FP16</td>
+      <td>1×3×448×448</td>
+      <td>160.4</td>
+      <td>60.0042</td>
+      <td>16.67 FPS</td>
+    </tr>
+    <tr>
+      <td>mobileseg_mobilenetv2_cityscapes_1024x512.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×512×1024</td>
+      <td>627.3</td>
+      <td>26.8974</td>
+      <td>37.18 FPS</td>
+    </tr>
+    <tr>
+      <td>nanotrack_backbone1</td>
+      <td>FP32</td>
+      <td>1×3×127×127</td>
+      <td>60.5</td>
+      <td>2.9118</td>
+      <td>343.43 FPS</td>
+    </tr>
+    <tr>
+      <td>nanotrack_backbone2.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×255×255</td>
+      <td>126.1</td>
+      <td>2.3099</td>
+      <td>432.92 FPS</td>
+    </tr>
+    <tr>
+      <td>nanotrack_head.q</td>
+      <td>INT8 静态</td>
+      <td>1×96×8×8（2 个）</td>
+      <td>125.8</td>
+      <td>0.4176</td>
+      <td>2394.64 次/秒</td>
+    </tr>
+    <tr>
+      <td>ocsort_yoloxs_sim.fp32</td>
+      <td>FP32</td>
+      <td>1×3×608×1088</td>
+      <td>156.8</td>
+      <td>497.6131</td>
+      <td>2.01 FPS</td>
+    </tr>
+    <tr>
+      <td>PP-OCRv6_small_det_640x640.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640</td>
+      <td>93.1</td>
+      <td>65.496</td>
+      <td>15.27 FPS</td>
+    </tr>
+    <tr>
+      <td>PP-OCRv6_small_rec_48x320.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×48×320</td>
+      <td>119.2</td>
+      <td>16.2277</td>
+      <td>61.62 FPS</td>
+    </tr>
+    <tr>
+      <td>PP-OCRv6_tiny_det_640x640.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640</td>
+      <td>83.9</td>
+      <td>33.5612</td>
+      <td>29.80 FPS</td>
+    </tr>
+    <tr>
+      <td>PP-OCRv6_tiny_rec_48x320.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×48×320</td>
+      <td>64.8</td>
+      <td>4.3594</td>
+      <td>229.39 FPS</td>
+    </tr>
+    <tr>
+      <td>pp_liteseg.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×512×1024</td>
+      <td>719.8</td>
+      <td>154.4309</td>
+      <td>6.48 FPS</td>
+    </tr>
+    <tr>
+      <td>resnet18.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>107.6</td>
+      <td>3.0017</td>
+      <td>333.14 FPS</td>
+    </tr>
+    <tr>
+      <td>resnet50.b4.q</td>
+      <td>INT8 静态</td>
+      <td>4×3×224×224</td>
+      <td>210.6</td>
+      <td>23.1689</td>
+      <td>172.65 图/秒</td>
+    </tr>
+    <tr>
+      <td>resnet50.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>150.3</td>
+      <td>14.794</td>
+      <td>67.59 FPS</td>
+    </tr>
+    <tr>
+      <td>resnet50.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>258.9</td>
+      <td>7.3513</td>
+      <td>136.03 FPS</td>
+    </tr>
+    <tr>
+      <td>rfdetr-medium.fp16</td>
+      <td>FP16</td>
+      <td>1×3×576×576</td>
+      <td>777.2</td>
+      <td>133.3807</td>
+      <td>7.50 FPS</td>
+    </tr>
+    <tr>
+      <td>rfdetr-nano.fp16</td>
+      <td>FP16</td>
+      <td>1×3×384×384</td>
+      <td>657.7</td>
+      <td>48.8772</td>
+      <td>20.46 FPS</td>
+    </tr>
+    <tr>
+      <td>rfdetr-small.fp16</td>
+      <td>FP16</td>
+      <td>1×3×512×512</td>
+      <td>715.3</td>
+      <td>86.7667</td>
+      <td>11.53 FPS</td>
+    </tr>
+    <tr>
+      <td>rtdetr_r18.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>531.9</td>
+      <td>78.8675</td>
+      <td>12.68 FPS</td>
+    </tr>
+    <tr>
+      <td>rtdetrv2_s.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>513.6</td>
+      <td>79.3641</td>
+      <td>12.60 FPS</td>
+    </tr>
+    <tr>
+      <td>rtmpose_m.fp16</td>
+      <td>FP16</td>
+      <td>1×3×256×192</td>
+      <td>246.7</td>
+      <td>12.3374</td>
+      <td>81.05 FPS</td>
+    </tr>
+    <tr>
+      <td>rtmpose_s.fp16</td>
+      <td>FP16</td>
+      <td>1×3×256×192</td>
+      <td>164.4</td>
+      <td>7.086</td>
+      <td>141.12 FPS</td>
+    </tr>
+    <tr>
+      <td>siglip2_text_encoder.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×64</td>
+      <td>4660.3</td>
+      <td>38.4899</td>
+      <td>25.98 次/秒</td>
+    </tr>
+    <tr>
+      <td>siglip2_vision_encoder_fp16_proj.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×224×224</td>
+      <td>990.2</td>
+      <td>69.8554</td>
+      <td>14.32 FPS</td>
+    </tr>
+    <tr>
+      <td>stgcn.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×30×14（2 个）</td>
+      <td>207.4</td>
+      <td>55.22</td>
+      <td>18.11 次/秒</td>
+    </tr>
+    <tr>
+      <td>stgcn.fp32</td>
+      <td>FP32</td>
+      <td>1×3×30×14（2 个）</td>
+      <td>210.5</td>
+      <td>374.9583</td>
+      <td>2.67 次/秒</td>
+    </tr>
+    <tr>
+      <td>superpoint_512x512_top512_batch1</td>
+      <td>FP32</td>
+      <td>1×1×512×512</td>
+      <td>70.0</td>
+      <td>553.7266</td>
+      <td>1.81 FPS</td>
+    </tr>
+    <tr>
+      <td>superpoint_512x512_top512_batch1.q</td>
+      <td>INT8 静态</td>
+      <td>1×1×512×512</td>
+      <td>116.0</td>
+      <td>35.337</td>
+      <td>28.30 FPS</td>
+    </tr>
+    <tr>
+      <td>text_encoder</td>
+      <td>FP32</td>
+      <td>1×77</td>
+      <td>2187.4</td>
+      <td>157.7542</td>
+      <td>6.34 次/秒</td>
+    </tr>
+    <tr>
+      <td>vit_b_16.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>390.7</td>
+      <td>46.1521</td>
+      <td>21.67 FPS</td>
+    </tr>
+    <tr>
+      <td>vit_b_16.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>617.4</td>
+      <td>33.8725</td>
+      <td>29.52 FPS</td>
+    </tr>
+    <tr>
+      <td>w600k_r50.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×112×112</td>
+      <td>468.3</td>
+      <td>16.0292</td>
+      <td>62.39 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo11m.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>1123.0</td>
+      <td>61.0085</td>
+      <td>16.39 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo11n.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>780.6</td>
+      <td>15.6459</td>
+      <td>63.91 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo11s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>796.0</td>
+      <td>26.944</td>
+      <td>37.11 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo12m.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>1530.8</td>
+      <td>107.9036</td>
+      <td>9.27 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo12n.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>1353.5</td>
+      <td>31.8668</td>
+      <td>31.38 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo12s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>1365.4</td>
+      <td>56.4434</td>
+      <td>17.72 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26m-depth.fp16</td>
+      <td>FP16</td>
+      <td>1×3×768×768</td>
+      <td>362.1</td>
+      <td>149.9383</td>
+      <td>6.67 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26m-seg.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640</td>
+      <td>432.5</td>
+      <td>135.6237</td>
+      <td>7.37 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26m-sem.fp16</td>
+      <td>FP16</td>
+      <td>1×3×512×1024</td>
+      <td>139.1</td>
+      <td>122.4969</td>
+      <td>8.16 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26m.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>2209.8</td>
+      <td>72.0573</td>
+      <td>13.88 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26n-depth.fp16</td>
+      <td>FP16</td>
+      <td>1×3×768×768</td>
+      <td>253.9</td>
+      <td>56.2354</td>
+      <td>17.78 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26n-seg.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640</td>
+      <td>305.0</td>
+      <td>27.4208</td>
+      <td>36.47 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26n-sem.fp16</td>
+      <td>FP16</td>
+      <td>1×3×512×1024</td>
+      <td>93.4</td>
+      <td>46.2331</td>
+      <td>21.63 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26n.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>1843.9</td>
+      <td>20.9367</td>
+      <td>47.76 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26s-depth.fp16</td>
+      <td>FP16</td>
+      <td>1×3×768×768</td>
+      <td>290.1</td>
+      <td>82.2036</td>
+      <td>12.16 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26s-seg.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640</td>
+      <td>341.3</td>
+      <td>54.5761</td>
+      <td>18.32 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26s-sem.fp16</td>
+      <td>FP16</td>
+      <td>1×3×512×1024</td>
+      <td>107.4</td>
+      <td>65.0104</td>
+      <td>15.38 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>1925.9</td>
+      <td>34.2574</td>
+      <td>29.19 FPS</td>
+    </tr>
+    <tr>
+      <td>yoloe-v8s-seg.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>267.6</td>
+      <td>606.6079</td>
+      <td>1.65 FPS</td>
+    </tr>
+    <tr>
+      <td>yoloe26n_text_sim.fp16</td>
+      <td>FP16</td>
+      <td>1×77</td>
+      <td>697.1</td>
+      <td>15.3364</td>
+      <td>65.20 次/秒</td>
+    </tr>
+    <tr>
+      <td>yoloe26n_vp_det_sim.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>159.1</td>
+      <td>27.5506</td>
+      <td>36.30 FPS</td>
+    </tr>
+    <tr>
+      <td>yoloe26n_vpe_sim.fp16</td>
+      <td>FP16</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>yolop-288-512-sim.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×288×512</td>
+      <td>1176.2</td>
+      <td>67.7056</td>
+      <td>14.77 FPS</td>
+    </tr>
+    <tr>
+      <td>yolopv2_288x512_sim.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×288×512</td>
+      <td>1317.6</td>
+      <td>63.1532</td>
+      <td>15.83 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov5_gesture.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>410.9</td>
+      <td>20.6009</td>
+      <td>48.54 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov5n-face_cut.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>781.5</td>
+      <td>23.0719</td>
+      <td>43.34 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov5n.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>626.3</td>
+      <td>14.5653</td>
+      <td>68.66 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov5s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>636.7</td>
+      <td>24.2083</td>
+      <td>41.31 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8_fire.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>506.6</td>
+      <td>24.1966</td>
+      <td>41.33 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8m-pose.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>883.6</td>
+      <td>51.0304</td>
+      <td>19.60 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8m-seg.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>897.3</td>
+      <td>59.0153</td>
+      <td>16.94 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8m.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>787.2</td>
+      <td>48.6478</td>
+      <td>20.56 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8m_no_dfl.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>774.7</td>
+      <td>47.7015</td>
+      <td>20.96 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8n-pose.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>635.0</td>
+      <td>15.5926</td>
+      <td>64.13 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8n-seg.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>646.8</td>
+      <td>16.615</td>
+      <td>60.19 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8n.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>543.0</td>
+      <td>14.0696</td>
+      <td>71.08 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8n_no_dfl.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>533.7</td>
+      <td>12.7707</td>
+      <td>78.30 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8s-pose.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>642.2</td>
+      <td>27.2614</td>
+      <td>36.68 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8s-seg.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>652.3</td>
+      <td>30.5863</td>
+      <td>32.69 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8s-worldv2.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>299.6</td>
+      <td>557.8269</td>
+      <td>1.79 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>549.6</td>
+      <td>25.0844</td>
+      <td>39.87 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8s_no_dfl.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>539.7</td>
+      <td>23.9148</td>
+      <td>41.82 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8x.fp16</td>
+      <td>FP16</td>
+      <td>1×3×960×960</td>
+      <td>358.5</td>
+      <td>466.9399</td>
+      <td>2.14 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8x.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×960×960</td>
+      <td>1072.0</td>
+      <td>260.6134</td>
+      <td>3.84 FPS</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **语音识别** · 3 个模型
 
-| 模型 | 数据类型 | 输入规格 | 加载 (ms) | 推理 (ms) | 吞吐 |
-| --- | --- | --- | ---: | ---: | ---: |
-| ctc-epoch-20-avg-1-chunk-16-left-128.q | INT8 静态 | 1×45×80（99 个） | 13918.8 | 98.1087 | 10.19 次/秒 |
-| SenseVoice | INT8 动态 | — | — | — | — |
-| SenseVoice Optimized | INT8 静态 | 1×100×560（4 个） | 6045.7 | 167.9832 | 5.95 次/秒 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>数据类型</th>
+      <th>输入规格</th>
+      <th>加载 (ms)</th>
+      <th>推理 (ms)</th>
+      <th>吞吐</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ctc-epoch-20-avg-1-chunk-16-left-128.q</td>
+      <td>INT8 静态</td>
+      <td>1×45×80（99 个）</td>
+      <td>13918.8</td>
+      <td>98.1087</td>
+      <td>10.19 次/秒</td>
+    </tr>
+    <tr>
+      <td>SenseVoice</td>
+      <td>INT8 动态</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>SenseVoice Optimized</td>
+      <td>INT8 静态</td>
+      <td>1×100×560（4 个）</td>
+      <td>6045.7</td>
+      <td>167.9832</td>
+      <td>5.95 次/秒</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **语音合成** · 7 个模型
 
-| 模型 | 数据类型 | 输入规格 | 加载 (ms) | 推理 (ms) | 吞吐 |
-| --- | --- | --- | ---: | ---: | ---: |
-| kokoro-v1.0-en.q | INT8 静态 | 1×40（3 个） | 3577.6 | 5674.3869 | 0.18 次/秒 |
-| kokoro-v1.1-zh.q | INT8 静态 | 1×40（3 个） | 4465.9 | 4835.5494 | 0.21 次/秒 |
-| matcha-icefall-en_US-ljspeech · model-steps-3.q | INT8 静态 | 1×48（4 个） | 3568.3 | 235.306 | 4.25 次/秒 |
-| matcha-icefall-zh-baker · model-steps-3.q | INT8 静态 | 1×48（4 个） | 3574.4 | 579.1148 | 1.73 次/秒 |
-| matcha-icefall-zh-en · model-steps-3.q | INT8 静态 | 1×48（4 个） | 3576.1 | 615.0739 | 1.63 次/秒 |
-| vocos-16khz-univ.q | INT8 静态 | 1×80×200 | 124.1 | 11.8961 | 84.06 次/秒 |
-| vocos-22khz-univ.q | INT8 静态 | 1×80×200 | 124.0 | 11.9937 | 83.38 次/秒 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>数据类型</th>
+      <th>输入规格</th>
+      <th>加载 (ms)</th>
+      <th>推理 (ms)</th>
+      <th>吞吐</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>kokoro-v1.0-en.q</td>
+      <td>INT8 静态</td>
+      <td>1×40（3 个）</td>
+      <td>3577.6</td>
+      <td>5674.3869</td>
+      <td>0.18 次/秒</td>
+    </tr>
+    <tr>
+      <td>kokoro-v1.1-zh.q</td>
+      <td>INT8 静态</td>
+      <td>1×40（3 个）</td>
+      <td>4465.9</td>
+      <td>4835.5494</td>
+      <td>0.21 次/秒</td>
+    </tr>
+    <tr>
+      <td>matcha-icefall-en_US-ljspeech · model-steps-3.q</td>
+      <td>INT8 静态</td>
+      <td>1×48（4 个）</td>
+      <td>3568.3</td>
+      <td>235.306</td>
+      <td>4.25 次/秒</td>
+    </tr>
+    <tr>
+      <td>matcha-icefall-zh-baker · model-steps-3.q</td>
+      <td>INT8 静态</td>
+      <td>1×48（4 个）</td>
+      <td>3574.4</td>
+      <td>579.1148</td>
+      <td>1.73 次/秒</td>
+    </tr>
+    <tr>
+      <td>matcha-icefall-zh-en · model-steps-3.q</td>
+      <td>INT8 静态</td>
+      <td>1×48（4 个）</td>
+      <td>3576.1</td>
+      <td>615.0739</td>
+      <td>1.63 次/秒</td>
+    </tr>
+    <tr>
+      <td>vocos-16khz-univ.q</td>
+      <td>INT8 静态</td>
+      <td>1×80×200</td>
+      <td>124.1</td>
+      <td>11.8961</td>
+      <td>84.06 次/秒</td>
+    </tr>
+    <tr>
+      <td>vocos-22khz-univ.q</td>
+      <td>INT8 静态</td>
+      <td>1×80×200</td>
+      <td>124.0</td>
+      <td>11.9937</td>
+      <td>83.38 次/秒</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **交付用例** · 2 个模型
 
-| 模型 | 数据类型 | 输入规格 | 加载 (ms) | 推理 (ms) | 吞吐 |
-| --- | --- | --- | ---: | ---: | ---: |
-| LAS2-M | FP16 | 1×3×288×384（2 个） | 428.0 | 38.4232 | 26.03 对/秒 |
-| Laya 多语言 | INT8 静态 | 2×96（5 个） | 2877.1 | 297.7464 | 6.72 题/秒 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>数据类型</th>
+      <th>输入规格</th>
+      <th>加载 (ms)</th>
+      <th>推理 (ms)</th>
+      <th>吞吐</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LAS2-M</td>
+      <td>FP16</td>
+      <td>1×3×288×384（2 个）</td>
+      <td>428.0</td>
+      <td>38.4232</td>
+      <td>26.03 对/秒</td>
+    </tr>
+    <tr>
+      <td>Laya 多语言</td>
+      <td>INT8 静态</td>
+      <td>2×96（5 个）</td>
+      <td>2877.1</td>
+      <td>297.7464</td>
+      <td>6.72 题/秒</td>
+    </tr>
+  </tbody>
+</table>
+
 
 ### EP · 8 线程
 
@@ -293,141 +1855,1039 @@ sidebar_position: 1
 
 **视觉** · 109 个模型
 
-| 模型 | 数据类型 | 输入规格 | 加载 (ms) | 推理 (ms) | 吞吐 |
-| --- | --- | --- | ---: | ---: | ---: |
-| 2d106det | FP32 | 1×3×192×192 | 86.8 | 4.8065 | 208.05 FPS |
-| adaface_ir101_webface12m_merged.dynq | INT8 动态 | 1×3×112×112 | 318.7 | 89.3864 | 11.19 FPS |
-| arcface_mobilefacenet_cut.q | INT8 静态 | 1×3×112×112 | 295.9 | 2.1887 | 456.89 FPS |
-| avtrack_deit_depth4.q | INT8 静态 | 1×3×128×128（2 个） | 341.6 | 4.8625 | 205.66 次/秒 |
-| avtrack_deit_depth6.q | INT8 静态 | 1×3×128×128（2 个） | 442.0 | 6.6769 | 149.77 次/秒 |
-| BANet 2D Small | INT8 静态 | 2×3×512×640 | 2729.7 | 77.5444 | 12.90 对/秒 |
-| clip_text | FP32 | 4×77 | 2018.8 | 178.8555 | 5.59 次/秒 |
-| cosplace_resnet50_512.q | INT8 静态 | 1×3×512×512 | 569.3 | 22.1777 | 45.09 FPS |
-| deimv2m.fp16 | FP16 | 1×3×640×640（2 个） | 1521.2 | 198.9919 | 5.03 FPS |
-| deimv2n.fp16 | FP16 | 1×3×640×640（2 个） | 635.6 | 30.477 | 32.81 FPS |
-| deimv2s.fp16 | FP16 | 1×3×640×640（2 个） | 1452.4 | 148.988 | 6.71 FPS |
-| det_10g.q | INT8 静态 | 1×3×640×640 | 566.7 | 21.5412 | 46.42 FPS |
-| det_10g_fixed.q | INT8 静态 | 1×3×640×640 | 300.1 | 12.9465 | 77.24 FPS |
-| efficientnet_v1_b0.fp16 | FP16 | 1×3×224×224 | 122.7 | 9.7578 | 102.48 FPS |
-| efficientnet_v1_b0.q | INT8 静态 | 1×3×224×224 | 639.9 | 7.7368 | 129.25 FPS |
-| efficientnet_v1_b1.fp16 | FP16 | 1×3×224×224 | 164.1 | 13.9434 | 71.72 FPS |
-| efficientnet_v1_b1.q | INT8 静态 | 1×3×224×224 | 863.5 | 11.2056 | 89.24 FPS |
-| efficientnet_v2_s.fp16 | FP16 | 1×3×224×224 | 262.9 | 18.5983 | 53.77 FPS |
-| efficientnet_v2_s.q | INT8 静态 | 1×3×224×224 | 1525.5 | 11.299 | 88.50 FPS |
-| emotion_lstm_affwild2_final.q | INT8 静态 | 1×10×512 | 44.1 | 6.4874 | 154.14 次/秒 |
-| emotion_resnet50_features.dynq | INT8 动态 | 1×3×224×224 | 129.3 | 41.5344 | 24.08 FPS |
-| emotion_resnet50_final.q | INT8 静态 | 1×3×224×224 | 289.1 | 5.4024 | 185.10 FPS |
-| genderage.q | INT8 静态 | 1×3×96×96 | 140.9 | 0.5486 | 1822.82 FPS |
-| image_encoder.fp16 | FP16 | 1×3×256×256 | 682.1 | 49.6875 | 20.13 FPS |
-| lightglue_for_superpoint_512_depth1.fp16 | FP16 | 2×512×2（2 个） | — | — | — |
-| lightglue_for_superpoint_512_depth9.fp16 | FP16 | 2×512×2（2 个） | — | — | — |
-| mixformer_v2.q | INT8 静态 | 1×3×112×112（3 个） | 475.1 | 11.1365 | 89.79 次/秒 |
-| mobileclip.q | INT8 静态 | 1×77 | 967.1 | 19.0334 | 52.54 次/秒 |
-| mobilenet_v1.q | INT8 静态 | 1×3×224×224 | 151.8 | 1.6057 | 622.78 FPS |
-| mobilenet_v2.q | INT8 静态 | 1×3×224×224 | 246.0 | 1.8699 | 534.79 FPS |
-| mobilenet_v3_large.fp16 | FP16 | 1×3×224×224 | 102.8 | 4.6166 | 216.61 FPS |
-| mobilenet_v3_small.fp16 | FP16 | 1×3×224×224 | 88.3 | 2.7686 | 361.19 FPS |
-| mobilesam_decoder_sim.dynq | INT8 动态 | 1×256×28×28（5 个） | 349.0 | 16.1035 | 62.10 次/秒 |
-| mobilesam_encoder_tiny_sim.fp16 | FP16 | 1×3×448×448 | 178.5 | 39.4239 | 25.37 FPS |
-| mobileseg_mobilenetv2_cityscapes_1024x512.q | INT8 静态 | 1×3×512×1024 | 687.1 | 15.8981 | 62.90 FPS |
-| nanotrack_backbone1 | FP32 | 1×3×127×127 | 66.4 | 1.9871 | 503.25 FPS |
-| nanotrack_backbone2.q | INT8 静态 | 1×3×255×255 | 136.5 | 1.6563 | 603.76 FPS |
-| nanotrack_head.q | INT8 静态 | 1×96×8×8（2 个） | 132.0 | 0.4144 | 2413.13 次/秒 |
-| ocsort_yoloxs_sim.fp32 | FP32 | 1×3×608×1088 | 172.6 | 327.4922 | 3.05 FPS |
-| PP-OCRv6_small_det_640x640.fp16 | FP16 | 1×3×640×640 | 102.1 | 44.5417 | 22.45 FPS |
-| PP-OCRv6_small_rec_48x320.dynq | INT8 动态 | 1×3×48×320 | 131.0 | 12.0681 | 82.86 FPS |
-| PP-OCRv6_tiny_det_640x640.fp16 | FP16 | 1×3×640×640 | 91.9 | 25.8725 | 38.65 FPS |
-| PP-OCRv6_tiny_rec_48x320.dynq | INT8 动态 | 1×3×48×320 | 70.6 | 3.054 | 327.44 FPS |
-| pp_liteseg.q | INT8 静态 | 1×3×512×1024 | 794.3 | 122.7581 | 8.15 FPS |
-| resnet18.q | INT8 静态 | 1×3×224×224 | 118.3 | 2.2268 | 449.07 FPS |
-| resnet50.b4.q | INT8 静态 | 4×3×224×224 | 232.8 | 15.0482 | 265.81 图/秒 |
-| resnet50.fp16 | FP16 | 1×3×224×224 | 168.7 | 12.0204 | 83.19 FPS |
-| resnet50.q | INT8 静态 | 1×3×224×224 | 286.2 | 5.4645 | 183.00 FPS |
-| rfdetr-medium.fp16 | FP16 | 1×3×576×576 | 864.9 | 91.2361 | 10.96 FPS |
-| rfdetr-nano.fp16 | FP16 | 1×3×384×384 | 731.8 | 34.3156 | 29.14 FPS |
-| rfdetr-small.fp16 | FP16 | 1×3×512×512 | 797.8 | 56.7743 | 17.61 FPS |
-| rtdetr_r18.fp16 | FP16 | 1×3×640×640（2 个） | 595.0 | 55.1402 | 18.14 FPS |
-| rtdetrv2_s.fp16 | FP16 | 1×3×640×640（2 个） | 570.9 | 56.0562 | 17.84 FPS |
-| rtmpose_m.fp16 | FP16 | 1×3×256×192 | 272.9 | 10.4211 | 95.96 FPS |
-| rtmpose_s.fp16 | FP16 | 1×3×256×192 | 181.9 | 5.8506 | 170.92 FPS |
-| siglip2_text_encoder.dynq | INT8 动态 | 1×64 | 5269.7 | 35.4767 | 28.19 次/秒 |
-| siglip2_vision_encoder_fp16_proj.dynq | INT8 动态 | 1×3×224×224 | 1138.4 | 56.5424 | 17.69 FPS |
-| stgcn.dynq | INT8 动态 | 1×3×30×14（2 个） | 230.8 | 51.2507 | 19.51 次/秒 |
-| stgcn.fp32 | FP32 | 1×3×30×14（2 个） | 231.9 | 411.8631 | 2.43 次/秒 |
-| superpoint_512x512_top512_batch1 | FP32 | 1×1×512×512 | 77.8 | 364.5834 | 2.74 FPS |
-| superpoint_512x512_top512_batch1.q | INT8 静态 | 1×1×512×512 | 127.3 | 25.6731 | 38.95 FPS |
-| text_encoder | FP32 | 1×77 | 2492.4 | 118.0248 | 8.47 次/秒 |
-| vit_b_16.fp16 | FP16 | 1×3×224×224 | 448.3 | 35.7181 | 28.00 FPS |
-| vit_b_16.q | INT8 静态 | 1×3×224×224 | 678.3 | 23.234 | 43.04 FPS |
-| w600k_r50.q | INT8 静态 | 1×3×112×112 | 513.6 | 11.5322 | 86.71 FPS |
-| yolo11m.q | INT8 静态 | 1×3×640×640 | 1222.9 | 40.339 | 24.79 FPS |
-| yolo11n.q | INT8 静态 | 1×3×640×640 | 856.3 | 11.1354 | 89.80 FPS |
-| yolo11s.q | INT8 静态 | 1×3×640×640 | 874.2 | 18.6977 | 53.48 FPS |
-| yolo12m.q | INT8 静态 | 1×3×640×640 | 1665.0 | 70.2222 | 14.24 FPS |
-| yolo12n.q | INT8 静态 | 1×3×640×640 | 1480.1 | 22.1981 | 45.05 FPS |
-| yolo12s.q | INT8 静态 | 1×3×640×640 | 1501.3 | 37.2073 | 26.88 FPS |
-| yolo26m-depth.fp16 | FP16 | 1×3×768×768 | 407.5 | 115.94 | 8.63 FPS |
-| yolo26m-seg.fp16 | FP16 | 1×3×640×640 | 480.4 | 99.8796 | 10.01 FPS |
-| yolo26m-sem.fp16 | FP16 | 1×3×512×1024 | 155.1 | 96.2011 | 10.39 FPS |
-| yolo26m.q | INT8 静态 | 1×3×640×640 | 2423.1 | 49.4036 | 20.24 FPS |
-| yolo26n-depth.fp16 | FP16 | 1×3×768×768 | 282.8 | 40.3441 | 24.79 FPS |
-| yolo26n-seg.fp16 | FP16 | 1×3×640×640 | 338.1 | 20.1214 | 49.70 FPS |
-| yolo26n-sem.fp16 | FP16 | 1×3×512×1024 | 103.1 | 35.2883 | 28.34 FPS |
-| yolo26n.q | INT8 静态 | 1×3×640×640 | 2026.1 | 15.6047 | 64.08 FPS |
-| yolo26s-depth.fp16 | FP16 | 1×3×768×768 | 319.9 | 58.2261 | 17.17 FPS |
-| yolo26s-seg.fp16 | FP16 | 1×3×640×640 | 376.5 | 39.0918 | 25.58 FPS |
-| yolo26s-sem.fp16 | FP16 | 1×3×512×1024 | 118.5 | 49.8083 | 20.08 FPS |
-| yolo26s.q | INT8 静态 | 1×3×640×640 | 2105.5 | 24.8169 | 40.30 FPS |
-| yoloe-v8s-seg.dynq | INT8 动态 | 1×3×640×640（2 个） | 299.2 | 477.1767 | 2.10 FPS |
-| yoloe26n_text_sim.fp16 | FP16 | 1×77 | 814.0 | 12.6128 | 79.28 次/秒 |
-| yoloe26n_vp_det_sim.fp16 | FP16 | 1×3×640×640（2 个） | 175.9 | 20.0038 | 49.99 FPS |
-| yoloe26n_vpe_sim.fp16 | FP16 | — | — | — | — |
-| yolop-288-512-sim.q | INT8 静态 | 1×3×288×512 | 1279.3 | 37.6038 | 26.59 FPS |
-| yolopv2_288x512_sim.q | INT8 静态 | 1×3×288×512 | 1431.2 | 38.8652 | 25.73 FPS |
-| yolov5_gesture.q | INT8 静态 | 1×3×640×640 | 457.3 | 13.3798 | 74.74 FPS |
-| yolov5n-face_cut.q | INT8 静态 | 1×3×640×640 | 851.7 | 17.891 | 55.89 FPS |
-| yolov5n.q | INT8 静态 | 1×3×640×640 | 691.1 | 10.186 | 98.17 FPS |
-| yolov5s.q | INT8 静态 | 1×3×640×640 | 699.7 | 16.5656 | 60.37 FPS |
-| yolov8_fire.q | INT8 静态 | 1×3×640×640 | 555.4 | 16.53 | 60.50 FPS |
-| yolov8m-pose.q | INT8 静态 | 1×3×640×640 | 967.4 | 34.8746 | 28.67 FPS |
-| yolov8m-seg.q | INT8 静态 | 1×3×640×640 | 986.5 | 39.7526 | 25.16 FPS |
-| yolov8m.q | INT8 静态 | 1×3×640×640 | 862.9 | 33.0445 | 30.26 FPS |
-| yolov8m_no_dfl.q | INT8 静态 | 1×3×640×640 | 852.8 | 32.0549 | 31.20 FPS |
-| yolov8n-pose.q | INT8 静态 | 1×3×640×640 | 694.3 | 11.2655 | 88.77 FPS |
-| yolov8n-seg.q | INT8 静态 | 1×3×640×640 | 705.6 | 11.7536 | 85.08 FPS |
-| yolov8n.q | INT8 静态 | 1×3×640×640 | 595.1 | 10.1112 | 98.90 FPS |
-| yolov8n_no_dfl.q | INT8 静态 | 1×3×640×640 | 584.8 | 8.8482 | 113.02 FPS |
-| yolov8s-pose.q | INT8 静态 | 1×3×640×640 | 699.6 | 18.8981 | 52.92 FPS |
-| yolov8s-seg.q | INT8 静态 | 1×3×640×640 | 717.4 | 20.9103 | 47.82 FPS |
-| yolov8s-worldv2.dynq | INT8 动态 | 1×3×640×640（2 个） | 335.2 | 464.6273 | 2.15 FPS |
-| yolov8s.q | INT8 静态 | 1×3×640×640 | 602.3 | 17.3293 | 57.71 FPS |
-| yolov8s_no_dfl.q | INT8 静态 | 1×3×640×640 | 593.3 | 16.1365 | 61.97 FPS |
-| yolov8x.fp16 | FP16 | 1×3×960×960 | 404.0 | 279.9748 | 3.57 FPS |
-| yolov8x.q | INT8 静态 | 1×3×960×960 | 1173.9 | 166.2525 | 6.01 FPS |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>数据类型</th>
+      <th>输入规格</th>
+      <th>加载 (ms)</th>
+      <th>推理 (ms)</th>
+      <th>吞吐</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2d106det</td>
+      <td>FP32</td>
+      <td>1×3×192×192</td>
+      <td>86.8</td>
+      <td>4.8065</td>
+      <td>208.05 FPS</td>
+    </tr>
+    <tr>
+      <td>adaface_ir101_webface12m_merged.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×112×112</td>
+      <td>318.7</td>
+      <td>89.3864</td>
+      <td>11.19 FPS</td>
+    </tr>
+    <tr>
+      <td>arcface_mobilefacenet_cut.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×112×112</td>
+      <td>295.9</td>
+      <td>2.1887</td>
+      <td>456.89 FPS</td>
+    </tr>
+    <tr>
+      <td>avtrack_deit_depth4.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×128×128（2 个）</td>
+      <td>341.6</td>
+      <td>4.8625</td>
+      <td>205.66 次/秒</td>
+    </tr>
+    <tr>
+      <td>avtrack_deit_depth6.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×128×128（2 个）</td>
+      <td>442.0</td>
+      <td>6.6769</td>
+      <td>149.77 次/秒</td>
+    </tr>
+    <tr>
+      <td>BANet 2D Small</td>
+      <td>INT8 静态</td>
+      <td>2×3×512×640</td>
+      <td>2729.7</td>
+      <td>77.5444</td>
+      <td>12.90 对/秒</td>
+    </tr>
+    <tr>
+      <td>clip_text</td>
+      <td>FP32</td>
+      <td>4×77</td>
+      <td>2018.8</td>
+      <td>178.8555</td>
+      <td>5.59 次/秒</td>
+    </tr>
+    <tr>
+      <td>cosplace_resnet50_512.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×512×512</td>
+      <td>569.3</td>
+      <td>22.1777</td>
+      <td>45.09 FPS</td>
+    </tr>
+    <tr>
+      <td>deimv2m.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>1521.2</td>
+      <td>198.9919</td>
+      <td>5.03 FPS</td>
+    </tr>
+    <tr>
+      <td>deimv2n.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>635.6</td>
+      <td>30.477</td>
+      <td>32.81 FPS</td>
+    </tr>
+    <tr>
+      <td>deimv2s.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>1452.4</td>
+      <td>148.988</td>
+      <td>6.71 FPS</td>
+    </tr>
+    <tr>
+      <td>det_10g.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>566.7</td>
+      <td>21.5412</td>
+      <td>46.42 FPS</td>
+    </tr>
+    <tr>
+      <td>det_10g_fixed.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>300.1</td>
+      <td>12.9465</td>
+      <td>77.24 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v1_b0.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>122.7</td>
+      <td>9.7578</td>
+      <td>102.48 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v1_b0.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>639.9</td>
+      <td>7.7368</td>
+      <td>129.25 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v1_b1.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>164.1</td>
+      <td>13.9434</td>
+      <td>71.72 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v1_b1.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>863.5</td>
+      <td>11.2056</td>
+      <td>89.24 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v2_s.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>262.9</td>
+      <td>18.5983</td>
+      <td>53.77 FPS</td>
+    </tr>
+    <tr>
+      <td>efficientnet_v2_s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>1525.5</td>
+      <td>11.299</td>
+      <td>88.50 FPS</td>
+    </tr>
+    <tr>
+      <td>emotion_lstm_affwild2_final.q</td>
+      <td>INT8 静态</td>
+      <td>1×10×512</td>
+      <td>44.1</td>
+      <td>6.4874</td>
+      <td>154.14 次/秒</td>
+    </tr>
+    <tr>
+      <td>emotion_resnet50_features.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×224×224</td>
+      <td>129.3</td>
+      <td>41.5344</td>
+      <td>24.08 FPS</td>
+    </tr>
+    <tr>
+      <td>emotion_resnet50_final.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>289.1</td>
+      <td>5.4024</td>
+      <td>185.10 FPS</td>
+    </tr>
+    <tr>
+      <td>genderage.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×96×96</td>
+      <td>140.9</td>
+      <td>0.5486</td>
+      <td>1822.82 FPS</td>
+    </tr>
+    <tr>
+      <td>image_encoder.fp16</td>
+      <td>FP16</td>
+      <td>1×3×256×256</td>
+      <td>682.1</td>
+      <td>49.6875</td>
+      <td>20.13 FPS</td>
+    </tr>
+    <tr>
+      <td>lightglue_for_superpoint_512_depth1.fp16</td>
+      <td>FP16</td>
+      <td>2×512×2（2 个）</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>lightglue_for_superpoint_512_depth9.fp16</td>
+      <td>FP16</td>
+      <td>2×512×2（2 个）</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>mixformer_v2.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×112×112（3 个）</td>
+      <td>475.1</td>
+      <td>11.1365</td>
+      <td>89.79 次/秒</td>
+    </tr>
+    <tr>
+      <td>mobileclip.q</td>
+      <td>INT8 静态</td>
+      <td>1×77</td>
+      <td>967.1</td>
+      <td>19.0334</td>
+      <td>52.54 次/秒</td>
+    </tr>
+    <tr>
+      <td>mobilenet_v1.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>151.8</td>
+      <td>1.6057</td>
+      <td>622.78 FPS</td>
+    </tr>
+    <tr>
+      <td>mobilenet_v2.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>246.0</td>
+      <td>1.8699</td>
+      <td>534.79 FPS</td>
+    </tr>
+    <tr>
+      <td>mobilenet_v3_large.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>102.8</td>
+      <td>4.6166</td>
+      <td>216.61 FPS</td>
+    </tr>
+    <tr>
+      <td>mobilenet_v3_small.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>88.3</td>
+      <td>2.7686</td>
+      <td>361.19 FPS</td>
+    </tr>
+    <tr>
+      <td>mobilesam_decoder_sim.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×256×28×28（5 个）</td>
+      <td>349.0</td>
+      <td>16.1035</td>
+      <td>62.10 次/秒</td>
+    </tr>
+    <tr>
+      <td>mobilesam_encoder_tiny_sim.fp16</td>
+      <td>FP16</td>
+      <td>1×3×448×448</td>
+      <td>178.5</td>
+      <td>39.4239</td>
+      <td>25.37 FPS</td>
+    </tr>
+    <tr>
+      <td>mobileseg_mobilenetv2_cityscapes_1024x512.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×512×1024</td>
+      <td>687.1</td>
+      <td>15.8981</td>
+      <td>62.90 FPS</td>
+    </tr>
+    <tr>
+      <td>nanotrack_backbone1</td>
+      <td>FP32</td>
+      <td>1×3×127×127</td>
+      <td>66.4</td>
+      <td>1.9871</td>
+      <td>503.25 FPS</td>
+    </tr>
+    <tr>
+      <td>nanotrack_backbone2.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×255×255</td>
+      <td>136.5</td>
+      <td>1.6563</td>
+      <td>603.76 FPS</td>
+    </tr>
+    <tr>
+      <td>nanotrack_head.q</td>
+      <td>INT8 静态</td>
+      <td>1×96×8×8（2 个）</td>
+      <td>132.0</td>
+      <td>0.4144</td>
+      <td>2413.13 次/秒</td>
+    </tr>
+    <tr>
+      <td>ocsort_yoloxs_sim.fp32</td>
+      <td>FP32</td>
+      <td>1×3×608×1088</td>
+      <td>172.6</td>
+      <td>327.4922</td>
+      <td>3.05 FPS</td>
+    </tr>
+    <tr>
+      <td>PP-OCRv6_small_det_640x640.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640</td>
+      <td>102.1</td>
+      <td>44.5417</td>
+      <td>22.45 FPS</td>
+    </tr>
+    <tr>
+      <td>PP-OCRv6_small_rec_48x320.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×48×320</td>
+      <td>131.0</td>
+      <td>12.0681</td>
+      <td>82.86 FPS</td>
+    </tr>
+    <tr>
+      <td>PP-OCRv6_tiny_det_640x640.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640</td>
+      <td>91.9</td>
+      <td>25.8725</td>
+      <td>38.65 FPS</td>
+    </tr>
+    <tr>
+      <td>PP-OCRv6_tiny_rec_48x320.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×48×320</td>
+      <td>70.6</td>
+      <td>3.054</td>
+      <td>327.44 FPS</td>
+    </tr>
+    <tr>
+      <td>pp_liteseg.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×512×1024</td>
+      <td>794.3</td>
+      <td>122.7581</td>
+      <td>8.15 FPS</td>
+    </tr>
+    <tr>
+      <td>resnet18.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>118.3</td>
+      <td>2.2268</td>
+      <td>449.07 FPS</td>
+    </tr>
+    <tr>
+      <td>resnet50.b4.q</td>
+      <td>INT8 静态</td>
+      <td>4×3×224×224</td>
+      <td>232.8</td>
+      <td>15.0482</td>
+      <td>265.81 图/秒</td>
+    </tr>
+    <tr>
+      <td>resnet50.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>168.7</td>
+      <td>12.0204</td>
+      <td>83.19 FPS</td>
+    </tr>
+    <tr>
+      <td>resnet50.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>286.2</td>
+      <td>5.4645</td>
+      <td>183.00 FPS</td>
+    </tr>
+    <tr>
+      <td>rfdetr-medium.fp16</td>
+      <td>FP16</td>
+      <td>1×3×576×576</td>
+      <td>864.9</td>
+      <td>91.2361</td>
+      <td>10.96 FPS</td>
+    </tr>
+    <tr>
+      <td>rfdetr-nano.fp16</td>
+      <td>FP16</td>
+      <td>1×3×384×384</td>
+      <td>731.8</td>
+      <td>34.3156</td>
+      <td>29.14 FPS</td>
+    </tr>
+    <tr>
+      <td>rfdetr-small.fp16</td>
+      <td>FP16</td>
+      <td>1×3×512×512</td>
+      <td>797.8</td>
+      <td>56.7743</td>
+      <td>17.61 FPS</td>
+    </tr>
+    <tr>
+      <td>rtdetr_r18.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>595.0</td>
+      <td>55.1402</td>
+      <td>18.14 FPS</td>
+    </tr>
+    <tr>
+      <td>rtdetrv2_s.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>570.9</td>
+      <td>56.0562</td>
+      <td>17.84 FPS</td>
+    </tr>
+    <tr>
+      <td>rtmpose_m.fp16</td>
+      <td>FP16</td>
+      <td>1×3×256×192</td>
+      <td>272.9</td>
+      <td>10.4211</td>
+      <td>95.96 FPS</td>
+    </tr>
+    <tr>
+      <td>rtmpose_s.fp16</td>
+      <td>FP16</td>
+      <td>1×3×256×192</td>
+      <td>181.9</td>
+      <td>5.8506</td>
+      <td>170.92 FPS</td>
+    </tr>
+    <tr>
+      <td>siglip2_text_encoder.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×64</td>
+      <td>5269.7</td>
+      <td>35.4767</td>
+      <td>28.19 次/秒</td>
+    </tr>
+    <tr>
+      <td>siglip2_vision_encoder_fp16_proj.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×224×224</td>
+      <td>1138.4</td>
+      <td>56.5424</td>
+      <td>17.69 FPS</td>
+    </tr>
+    <tr>
+      <td>stgcn.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×30×14（2 个）</td>
+      <td>230.8</td>
+      <td>51.2507</td>
+      <td>19.51 次/秒</td>
+    </tr>
+    <tr>
+      <td>stgcn.fp32</td>
+      <td>FP32</td>
+      <td>1×3×30×14（2 个）</td>
+      <td>231.9</td>
+      <td>411.8631</td>
+      <td>2.43 次/秒</td>
+    </tr>
+    <tr>
+      <td>superpoint_512x512_top512_batch1</td>
+      <td>FP32</td>
+      <td>1×1×512×512</td>
+      <td>77.8</td>
+      <td>364.5834</td>
+      <td>2.74 FPS</td>
+    </tr>
+    <tr>
+      <td>superpoint_512x512_top512_batch1.q</td>
+      <td>INT8 静态</td>
+      <td>1×1×512×512</td>
+      <td>127.3</td>
+      <td>25.6731</td>
+      <td>38.95 FPS</td>
+    </tr>
+    <tr>
+      <td>text_encoder</td>
+      <td>FP32</td>
+      <td>1×77</td>
+      <td>2492.4</td>
+      <td>118.0248</td>
+      <td>8.47 次/秒</td>
+    </tr>
+    <tr>
+      <td>vit_b_16.fp16</td>
+      <td>FP16</td>
+      <td>1×3×224×224</td>
+      <td>448.3</td>
+      <td>35.7181</td>
+      <td>28.00 FPS</td>
+    </tr>
+    <tr>
+      <td>vit_b_16.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×224×224</td>
+      <td>678.3</td>
+      <td>23.234</td>
+      <td>43.04 FPS</td>
+    </tr>
+    <tr>
+      <td>w600k_r50.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×112×112</td>
+      <td>513.6</td>
+      <td>11.5322</td>
+      <td>86.71 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo11m.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>1222.9</td>
+      <td>40.339</td>
+      <td>24.79 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo11n.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>856.3</td>
+      <td>11.1354</td>
+      <td>89.80 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo11s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>874.2</td>
+      <td>18.6977</td>
+      <td>53.48 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo12m.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>1665.0</td>
+      <td>70.2222</td>
+      <td>14.24 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo12n.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>1480.1</td>
+      <td>22.1981</td>
+      <td>45.05 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo12s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>1501.3</td>
+      <td>37.2073</td>
+      <td>26.88 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26m-depth.fp16</td>
+      <td>FP16</td>
+      <td>1×3×768×768</td>
+      <td>407.5</td>
+      <td>115.94</td>
+      <td>8.63 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26m-seg.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640</td>
+      <td>480.4</td>
+      <td>99.8796</td>
+      <td>10.01 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26m-sem.fp16</td>
+      <td>FP16</td>
+      <td>1×3×512×1024</td>
+      <td>155.1</td>
+      <td>96.2011</td>
+      <td>10.39 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26m.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>2423.1</td>
+      <td>49.4036</td>
+      <td>20.24 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26n-depth.fp16</td>
+      <td>FP16</td>
+      <td>1×3×768×768</td>
+      <td>282.8</td>
+      <td>40.3441</td>
+      <td>24.79 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26n-seg.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640</td>
+      <td>338.1</td>
+      <td>20.1214</td>
+      <td>49.70 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26n-sem.fp16</td>
+      <td>FP16</td>
+      <td>1×3×512×1024</td>
+      <td>103.1</td>
+      <td>35.2883</td>
+      <td>28.34 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26n.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>2026.1</td>
+      <td>15.6047</td>
+      <td>64.08 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26s-depth.fp16</td>
+      <td>FP16</td>
+      <td>1×3×768×768</td>
+      <td>319.9</td>
+      <td>58.2261</td>
+      <td>17.17 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26s-seg.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640</td>
+      <td>376.5</td>
+      <td>39.0918</td>
+      <td>25.58 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26s-sem.fp16</td>
+      <td>FP16</td>
+      <td>1×3×512×1024</td>
+      <td>118.5</td>
+      <td>49.8083</td>
+      <td>20.08 FPS</td>
+    </tr>
+    <tr>
+      <td>yolo26s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>2105.5</td>
+      <td>24.8169</td>
+      <td>40.30 FPS</td>
+    </tr>
+    <tr>
+      <td>yoloe-v8s-seg.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>299.2</td>
+      <td>477.1767</td>
+      <td>2.10 FPS</td>
+    </tr>
+    <tr>
+      <td>yoloe26n_text_sim.fp16</td>
+      <td>FP16</td>
+      <td>1×77</td>
+      <td>814.0</td>
+      <td>12.6128</td>
+      <td>79.28 次/秒</td>
+    </tr>
+    <tr>
+      <td>yoloe26n_vp_det_sim.fp16</td>
+      <td>FP16</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>175.9</td>
+      <td>20.0038</td>
+      <td>49.99 FPS</td>
+    </tr>
+    <tr>
+      <td>yoloe26n_vpe_sim.fp16</td>
+      <td>FP16</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>yolop-288-512-sim.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×288×512</td>
+      <td>1279.3</td>
+      <td>37.6038</td>
+      <td>26.59 FPS</td>
+    </tr>
+    <tr>
+      <td>yolopv2_288x512_sim.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×288×512</td>
+      <td>1431.2</td>
+      <td>38.8652</td>
+      <td>25.73 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov5_gesture.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>457.3</td>
+      <td>13.3798</td>
+      <td>74.74 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov5n-face_cut.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>851.7</td>
+      <td>17.891</td>
+      <td>55.89 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov5n.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>691.1</td>
+      <td>10.186</td>
+      <td>98.17 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov5s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>699.7</td>
+      <td>16.5656</td>
+      <td>60.37 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8_fire.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>555.4</td>
+      <td>16.53</td>
+      <td>60.50 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8m-pose.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>967.4</td>
+      <td>34.8746</td>
+      <td>28.67 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8m-seg.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>986.5</td>
+      <td>39.7526</td>
+      <td>25.16 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8m.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>862.9</td>
+      <td>33.0445</td>
+      <td>30.26 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8m_no_dfl.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>852.8</td>
+      <td>32.0549</td>
+      <td>31.20 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8n-pose.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>694.3</td>
+      <td>11.2655</td>
+      <td>88.77 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8n-seg.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>705.6</td>
+      <td>11.7536</td>
+      <td>85.08 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8n.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>595.1</td>
+      <td>10.1112</td>
+      <td>98.90 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8n_no_dfl.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>584.8</td>
+      <td>8.8482</td>
+      <td>113.02 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8s-pose.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>699.6</td>
+      <td>18.8981</td>
+      <td>52.92 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8s-seg.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>717.4</td>
+      <td>20.9103</td>
+      <td>47.82 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8s-worldv2.dynq</td>
+      <td>INT8 动态</td>
+      <td>1×3×640×640（2 个）</td>
+      <td>335.2</td>
+      <td>464.6273</td>
+      <td>2.15 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8s.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>602.3</td>
+      <td>17.3293</td>
+      <td>57.71 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8s_no_dfl.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×640×640</td>
+      <td>593.3</td>
+      <td>16.1365</td>
+      <td>61.97 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8x.fp16</td>
+      <td>FP16</td>
+      <td>1×3×960×960</td>
+      <td>404.0</td>
+      <td>279.9748</td>
+      <td>3.57 FPS</td>
+    </tr>
+    <tr>
+      <td>yolov8x.q</td>
+      <td>INT8 静态</td>
+      <td>1×3×960×960</td>
+      <td>1173.9</td>
+      <td>166.2525</td>
+      <td>6.01 FPS</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **语音识别** · 3 个模型
 
-| 模型 | 数据类型 | 输入规格 | 加载 (ms) | 推理 (ms) | 吞吐 |
-| --- | --- | --- | ---: | ---: | ---: |
-| ctc-epoch-20-avg-1-chunk-16-left-128.q | INT8 静态 | 1×45×80（99 个） | 15557.0 | 97.6418 | 10.24 次/秒 |
-| SenseVoice | INT8 动态 | — | — | — | — |
-| SenseVoice Optimized | INT8 静态 | 1×100×560（4 个） | 6715.1 | 172.9706 | 5.78 次/秒 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>数据类型</th>
+      <th>输入规格</th>
+      <th>加载 (ms)</th>
+      <th>推理 (ms)</th>
+      <th>吞吐</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ctc-epoch-20-avg-1-chunk-16-left-128.q</td>
+      <td>INT8 静态</td>
+      <td>1×45×80（99 个）</td>
+      <td>15557.0</td>
+      <td>97.6418</td>
+      <td>10.24 次/秒</td>
+    </tr>
+    <tr>
+      <td>SenseVoice</td>
+      <td>INT8 动态</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>SenseVoice Optimized</td>
+      <td>INT8 静态</td>
+      <td>1×100×560（4 个）</td>
+      <td>6715.1</td>
+      <td>172.9706</td>
+      <td>5.78 次/秒</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **语音合成** · 7 个模型
 
-| 模型 | 数据类型 | 输入规格 | 加载 (ms) | 推理 (ms) | 吞吐 |
-| --- | --- | --- | ---: | ---: | ---: |
-| kokoro-v1.0-en.q | INT8 静态 | 1×40（3 个） | 3951.9 | 4872.731 | 0.21 次/秒 |
-| kokoro-v1.1-zh.q | INT8 静态 | 1×40（3 个） | 4955.7 | 4164.4512 | 0.24 次/秒 |
-| matcha-icefall-en_US-ljspeech · model-steps-3.q | INT8 静态 | 1×48（4 个） | 3979.7 | 234.4978 | 4.26 次/秒 |
-| matcha-icefall-zh-baker · model-steps-3.q | INT8 静态 | 1×48（4 个） | 3982.4 | 559.556 | 1.79 次/秒 |
-| matcha-icefall-zh-en · model-steps-3.q | INT8 静态 | 1×48（4 个） | 3971.4 | 608.9446 | 1.64 次/秒 |
-| vocos-16khz-univ.q | INT8 静态 | 1×80×200 | 137.1 | 10.1505 | 98.52 次/秒 |
-| vocos-22khz-univ.q | INT8 静态 | 1×80×200 | 137.7 | 10.2597 | 97.47 次/秒 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>数据类型</th>
+      <th>输入规格</th>
+      <th>加载 (ms)</th>
+      <th>推理 (ms)</th>
+      <th>吞吐</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>kokoro-v1.0-en.q</td>
+      <td>INT8 静态</td>
+      <td>1×40（3 个）</td>
+      <td>3951.9</td>
+      <td>4872.731</td>
+      <td>0.21 次/秒</td>
+    </tr>
+    <tr>
+      <td>kokoro-v1.1-zh.q</td>
+      <td>INT8 静态</td>
+      <td>1×40（3 个）</td>
+      <td>4955.7</td>
+      <td>4164.4512</td>
+      <td>0.24 次/秒</td>
+    </tr>
+    <tr>
+      <td>matcha-icefall-en_US-ljspeech · model-steps-3.q</td>
+      <td>INT8 静态</td>
+      <td>1×48（4 个）</td>
+      <td>3979.7</td>
+      <td>234.4978</td>
+      <td>4.26 次/秒</td>
+    </tr>
+    <tr>
+      <td>matcha-icefall-zh-baker · model-steps-3.q</td>
+      <td>INT8 静态</td>
+      <td>1×48（4 个）</td>
+      <td>3982.4</td>
+      <td>559.556</td>
+      <td>1.79 次/秒</td>
+    </tr>
+    <tr>
+      <td>matcha-icefall-zh-en · model-steps-3.q</td>
+      <td>INT8 静态</td>
+      <td>1×48（4 个）</td>
+      <td>3971.4</td>
+      <td>608.9446</td>
+      <td>1.64 次/秒</td>
+    </tr>
+    <tr>
+      <td>vocos-16khz-univ.q</td>
+      <td>INT8 静态</td>
+      <td>1×80×200</td>
+      <td>137.1</td>
+      <td>10.1505</td>
+      <td>98.52 次/秒</td>
+    </tr>
+    <tr>
+      <td>vocos-22khz-univ.q</td>
+      <td>INT8 静态</td>
+      <td>1×80×200</td>
+      <td>137.7</td>
+      <td>10.2597</td>
+      <td>97.47 次/秒</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **交付用例** · 2 个模型
 
-| 模型 | 数据类型 | 输入规格 | 加载 (ms) | 推理 (ms) | 吞吐 |
-| --- | --- | --- | ---: | ---: | ---: |
-| LAS2-M | FP16 | 1×3×288×384（2 个） | 470.1 | 24.3001 | 41.15 对/秒 |
-| Laya 多语言 | INT8 静态 | 2×96（5 个） | 3204.2 | 259.19 | 7.72 题/秒 |
+<table>
+  <thead>
+    <tr>
+      <th>模型</th>
+      <th>数据类型</th>
+      <th>输入规格</th>
+      <th>加载 (ms)</th>
+      <th>推理 (ms)</th>
+      <th>吞吐</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>LAS2-M</td>
+      <td>FP16</td>
+      <td>1×3×288×384（2 个）</td>
+      <td>470.1</td>
+      <td>24.3001</td>
+      <td>41.15 对/秒</td>
+    </tr>
+    <tr>
+      <td>Laya 多语言</td>
+      <td>INT8 静态</td>
+      <td>2×96（5 个）</td>
+      <td>3204.2</td>
+      <td>259.19</td>
+      <td>7.72 题/秒</td>
+    </tr>
+  </tbody>
+</table>
