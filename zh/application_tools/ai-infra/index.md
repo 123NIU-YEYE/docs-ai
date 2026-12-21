@@ -21,7 +21,13 @@ sidebar_position: 1
 
 表格按报告中的模型类型分组，并在每组内按模型名称排序。破折号表示详细报告没有提供该项有效数值。耗时和吞吐量单位标注在各表头中。
 
-端到端耗时取单次请求的 `total_ms` 换算为秒，从输入提交到输出完成，覆盖该任务的预处理、编码和推理或生成阶段。VLM、ASR、TTS 等模型的输入输出规模由分辨率、音频长度、token 数、音频时长和帧数等字段说明。
+`耗时 (s)` 是一次任务从开始处理输入到完整输出生成的墙钟时间，包含该任务实际执行的预处理、编码和推理或生成时间。各类任务的输入输出口径如下。
+
+- LLM：输入规模见 `pp1k` / `pp10k`，生成规模见 `tg512@1k` / `tg512@10k`。
+- VLM：输入为图片和文本提示，输出为生成文本。`分辨率`、`vision_tokens`、`text_tokens` 和 `output_tokens` 分别说明图片尺寸、图片 token、提示文本 token 和生成 token 数。
+- ASR：输入为音频，输出为识别文本。`耗时 (s)` 从提交音频开始计，到识别文本完整返回为止。`音频长度 (s)` 是输入音频时长，token 列记录本次任务的音频、文本和输出 token 数。
+- TTS：输入为固定文本“今天天气不错，我们一起去公园散步吧。”和参考音色 WAV，输出为合成语音 WAV。`耗时 (s)` 是从开始合成到 WAV 完成的时间；`audio_s` 是生成语音的时长，`frames` 是生成帧数，`rtf` 为耗时除以生成语音时长。
+- Embed、Rerank、Intent 及 VL Embed / VL Rerank：输入规模由 `pp512`、`vision_tokens` 和 `text_tokens` 等字段说明。
 
 完整测试明细见 [AI Infra 2026-12-15 发布包](https://archive.spacemit.com/spacemit-ai/ai-infra/ai-infra-20261215.tar.gz) 中的 LLAMA、EP 详细报告。
 
