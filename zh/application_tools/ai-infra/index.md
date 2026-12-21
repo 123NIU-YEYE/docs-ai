@@ -65,7 +65,7 @@ sidebar_position: 1
 **VLM** · 13 个模型
 
 | 模型 | 耗时 (s) | threads | 分辨率 | preprocess_ms | encoder_ms | pp (t/s) | tg (t/s) | 服务端 TTFT (s) | vision_tokens | text_tokens | output_tokens |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gemma4-E2B-IT-Q4_0 | 8.049 | 8 | 224×224 | 31.06 | 1111.23 | 110.16 | 13.59 | 3.41 | 225 | 25 | 64 |
 | LFM2.5-VL-1.6B-Q4_0 | 3.578 | 8 | 256×256 | 34.31 | 967.14 | 523.96 | 30.8 | 1.53 | 256 | 22 | 64 |
 | LFM2.5-VL-450M-Q4_0 | 1.223 | 8 | 256×256 | 37.59 | 281.89 | 1486.72 | 88.03 | 0.51 | 256 | 22 | 64 |
@@ -125,13 +125,13 @@ sidebar_position: 1
 **VL Embed** · 1 个模型
 
 | 模型 | 耗时 (s) | threads | pp (t/s) | preprocess_ms | encoder_ms | vision_tokens | text_tokens |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Qwen3-VL-Embedding-2B-Q4_0 | 1.557 | 8 | 445.38 | 58.07 | 890.65 | 256 | 3 |
 
 **VL Rerank** · 1 个模型
 
 | 模型 | 耗时 (s) | threads | pp (t/s) | preprocess_ms | encoder_ms | vision_tokens | text_tokens |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | Qwen3-VL-Reranker-2B-Q4_0 | 2.419 | 8 | 420.1 | 60.87 | 894.39 | 256 | 349 |
 
 ### EP · 4 线程
