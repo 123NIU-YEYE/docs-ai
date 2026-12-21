@@ -13,11 +13,11 @@ sidebar_position: 1
 
 # AI Infra
 
-本页汇总 2026 年 12 月 15 日 AI Infra 详细测试报告中的模型测试结果。测试数据来自 K3，软件环境为 Bianbu 4.0.9，覆盖 LLAMA 与 SpacemiT EP 两类推理方案。
+本页汇总 2026 年 12 月 15 日 AI Infra 详细测试报告中的模型测试结果。测试数据来自 K3，软件环境为 Bianbu 4.0.9，覆盖 LLAMA 与 ONNX Runtime 两类推理方案。
 
 ## 性能数据
 
-数据包括 LLAMA 的 64 个模型，以及 SpacemiT EP 在 4 线程和 8 线程配置下各 121 个模型，共 306 条模型结果。LLAMA 表格按模型类型列出线程数、输入规模、预处理及编码耗时、预填充与生成吞吐、服务端 TTFT、token 数量、帧率和实时率等性能指标；EP 表格列出数据类型、输入规格、加载耗时、推理耗时和吞吐。不同模型任务记录的性能指标有所不同，具体含义和单位以表头为准。
+数据包括 LLAMA 的 64 个模型，以及 ONNX Runtime 在 4 线程和 8 线程配置下各 121 个模型，共 306 条模型结果。LLAMA 表格按模型类型列出线程数、输入规模、预处理及编码耗时、预填充与生成吞吐、服务端 TTFT、token 数量、帧率和实时率等性能指标；ONNX Runtime 表格列出数据类型、输入规格、加载耗时、推理耗时和吞吐。不同模型任务记录的性能指标有所不同，具体含义和单位以表头为准。
 
 表格按报告中的模型类型分组，并在每组内按模型名称排序。破折号表示详细报告没有提供该项有效数值。耗时和吞吐量单位标注在各表头中。
 
@@ -29,7 +29,7 @@ sidebar_position: 1
 - TTS：输入为固定文本“今天天气不错，我们一起去公园散步吧。”和参考音色 WAV，输出为合成语音 WAV。`耗时 (s)` 是从开始合成到 WAV 完成的时间；`audio_s` 是生成语音的时长，`frames` 是生成帧数，`rtf` 为耗时除以生成语音时长。
 - Embed、Rerank、Intent 及 VL Embed / VL Rerank：输入规模由 `pp512`、`vision_tokens` 和 `text_tokens` 等字段说明。
 
-完整测试明细见 [AI Infra 2026-12-15 发布包](https://archive.spacemit.com/spacemit-ai/ai-infra/ai-infra-20261215.tar.gz) 中的 LLAMA、EP 详细报告。
+完整测试明细见 [AI Infra 2026-12-15 发布包](https://archive.spacemit.com/spacemit-ai/ai-infra/ai-infra-20261215.tar.gz) 中的 LLAMA、ONNX Runtime 详细报告。
 
 ### LLAMA（64 个模型）
 
@@ -805,7 +805,7 @@ sidebar_position: 1
 </table>
 
 
-### EP · 4 线程
+### ONNX Runtime · 4 线程
 
 共 121 个模型。
 
@@ -1849,7 +1849,7 @@ sidebar_position: 1
 </table>
 
 
-### EP · 8 线程
+### ONNX Runtime · 8 线程
 
 共 121 个模型。
 
