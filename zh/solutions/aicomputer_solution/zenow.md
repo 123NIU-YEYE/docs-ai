@@ -7,7 +7,8 @@ sidebar_position: 3
 ## 产品特点
 
 - **隐私保护**：所有数据本地处理，不上传云端
-- **多模型支持**：可同时运行 LLM、Embed、Rerank 三类模型
+- **多模型管理**：支持管理 LLM、Embed、Rerank 模型，按需加载并调用
+- **模型异步加载**：LLM、Embed、Rerank 可独立加载，加载过程互不阻塞；同时只运行一个 LLM
 - **知识库问答**：基于本地文档进行智能问答
 - **多轮对话**：保持上下文记忆的连续对话
 
@@ -26,27 +27,30 @@ sidebar_position: 3
 
 ### 核心技术栈
 
-知了基于以下核心技术构建：
+知了通过本地服务协同完成对话和知识库问答：
 
 - **前端框架**
   - Electron - 跨平台桌面应用框架
   - React + TypeScript - 用户界面
   - Vite - 构建工具
 
-- **后端框架**
-  - FastAPI - 高性能 API 服务
-  - Python - 运行环境
-  - SQLite - 本地数据存储
+- **知识库编排**
+  - `kb-sdk` - Python 本地服务，负责文档处理、检索和知识库问答流程编排
+- **模型服务**
+  - `spacemit-ai-gateway` - 管理模型目录、下载、加载和推理
+- **本地数据**
+  - SQLite - 保存知识库和检索数据，由 Zenow 与 `kb-sdk` 协同访问
 
 ### 系统架构图
 
-![](../static/zenow_26.png)
+![知了（Zenow）本地服务架构](../static/zenow_architecture.svg)
 
 
 ### 工作流程
 
-1. **对话流程**：用户输入 → 前端 → 后端会话管理 → LLM Server → 流式返回
-2. **知识库问答**：用户提问 → Embed 初始检索 → 加权融合（Embed + BM25 + Rerank） → LLM 生成答案
+1. **普通对话**：Zenow 将请求发送到本机 `spacemit-ai-gateway`，由 LLM 生成流式回复。
+2. **知识库问答**：Zenow 调用本机 `kb-sdk` 编排文档处理、Embed 检索、BM25、Rerank 和提示词组装，再调用 Gateway 的 LLM 生成答案。
+3. **数据与模型**：知识库数据保存在本地 SQLite。模型文件和推理服务由 Gateway 管理。
 
 ## 安装
 
@@ -91,6 +95,8 @@ sudo apt install zenow
 
 ![](../static/zenow_4.png)
 
+LLM、Embed 和 Rerank 按模型类型独立加载，加载过程互不阻塞。选择其他模型时，当前加载过程可以继续完成后再切换。关闭应用时，Zenow 会卸载由它启动的模型。
+
 > ⚠️ **重要提示**：为使用完整的知识库功能，建议至少下载并启动以下三类模型各一个：
 > - **LLM 模型**：用于对话生成
 > - **Embed 模型**：用于文本向量化
@@ -108,7 +114,7 @@ sudo apt install zenow
 
 ![](../static/zenow_13.png)
 
-应用会自动创建对话会话，支持多轮连续对话，保持上下文记忆。
+应用会自动创建对话会话，支持多轮连续对话，保持上下文记忆，并在流式输出期间显示生成 token 速度。
 
 ![](../static/zenow_19.png)
 
@@ -181,7 +187,7 @@ sudo apt install zenow
 **LLM 客户端参数（RAG 模式）**
 - **temperature（温度）**：默认 0（确定性输出）
 - **repeat_penalty（重复惩罚）**：默认 1.1
-- **max_tokens（最大生成长度）**：默认 120
+- **max_tokens（最大生成长度）**：默认 512
 
 **检索参数（retrieval）**
 
@@ -193,7 +199,7 @@ sudo apt install zenow
 
 - **initial_k（初始检索数量）**
   - 第一阶段 Embed 向量搜索的候选文档数量
-  - 默认：10
+  - 默认：20
   - 范围：5-100
   - 值越大召回率越高，但计算成本也越高
 
