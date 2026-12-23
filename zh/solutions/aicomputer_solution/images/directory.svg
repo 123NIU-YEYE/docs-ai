@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="536" viewBox="0 0 880 536" font-family="PingFang SC, Microsoft YaHei, Arial, sans-serif"><title>AI Computer 解决方案及应用 Demo 目录</title><rect width="880" height="536" fill="white"/>
+<path d="M440 52V73M225 88V73H655V88" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<rect x="302" y="10" width="276" height="42" rx="8" fill="#17385d"/>
+<text x="440" y="38" fill="white" text-anchor="middle" font-size="18" font-weight="600">AI Computer 解决方案汇总</text>
+<rect x="18" y="88" width="414" height="42" rx="8" fill="#e5efff"/>
+<text x="225" y="116" fill="#154d9e" text-anchor="middle" font-size="18" font-weight="600">解决方案</text>
+<rect x="448" y="88" width="414" height="42" rx="8" fill="#dff4ef"/>
+<text x="655" y="116" fill="#106553" text-anchor="middle" font-size="18" font-weight="600">应用 Demo</text>
+<path d="M36 188.5h16" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="59" y="194.5" fill="#154d9e" text-anchor="start" font-size="16" font-weight="600">Agent Harness</text>
+<path d="M191 188.5h15M206 161.5v54" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<path d="M206 161.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="227" y="166.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">平台方案说明</text>
+<path d="M206 188.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="227" y="193.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">BiBit 原生 Agent</text>
+<path d="M206 215.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="227" y="220.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">安全与运行时</text>
+<path d="M36 266h16" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="59" y="272" fill="#154d9e" text-anchor="start" font-size="16" font-weight="600">边缘视觉智能</text>
+<path d="M191 266h15M206 252.5v27" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<path d="M206 252.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="227" y="257.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">多路视频 YOLO</text>
+<path d="M206 279.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="227" y="284.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">见智 Seewise</text>
+<path d="M36 330h16" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="59" y="336" fill="#154d9e" text-anchor="start" font-size="16" font-weight="600">语音智能</text>
+<path d="M191 330h15M206 316.5v27" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<path d="M206 316.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="227" y="321.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">多路语音识别</text>
+<path d="M206 343.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="227" y="348.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">与会 Yumeet</text>
+<path d="M36 394h16" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="59" y="400" fill="#154d9e" text-anchor="start" font-size="16" font-weight="600">本地知识库</text>
+<path d="M191 394h15M206 380.5v27" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<path d="M206 380.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="227" y="385.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">知了 Zenow</text>
+<path d="M206 407.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="227" y="412.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">File2MD 文档解析</text>
+<path d="M36 444.5h16" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="59" y="450.5" fill="#154d9e" text-anchor="start" font-size="16" font-weight="600">AI NAS</text>
+<path d="M191 444.5h15M206 444.5v0" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<path d="M206 444.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="227" y="449.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">AI NAS 开发指南</text>
+<path d="M36 481.5h16" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="59" y="487.5" fill="#154d9e" text-anchor="start" font-size="16" font-weight="600">数字人</text>
+<path d="M191 481.5h15M206 481.5v0" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<path d="M206 481.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="227" y="486.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">数字人使用指南（待补充）</text>
+<path d="M36 130V481.5" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<path d="M466 234h16" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="489" y="240" fill="#106553" text-anchor="start" font-size="16" font-weight="600">AI Agent 应用</text>
+<path d="M621 234h15M636 169.5v129" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<path d="M636 169.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="657" y="174.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">Claude Code</text>
+<path d="M636 212.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="657" y="217.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">OpenClaw</text>
+<path d="M636 255.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="657" y="260.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">Hermes</text>
+<path d="M636 298.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="657" y="303.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">DeepSeek Harness</text>
+<path d="M466 393h16" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="489" y="399" fill="#106553" text-anchor="start" font-size="16" font-weight="600">其他应用 Demo</text>
+<path d="M621 393h15M636 371.5v43" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<path d="M636 371.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="657" y="376.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">SpacemiT AI Lab</text>
+<path d="M636 414.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
+<text x="657" y="419.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">点将 Agentforce</text>
+<path d="M466 130V393" fill="none" stroke="#a0aec0" stroke-width="2"/>
+</svg>
