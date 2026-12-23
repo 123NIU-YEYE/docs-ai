@@ -45,7 +45,7 @@
 <text x="59" y="487.5" fill="#154d9e" text-anchor="start" font-size="16" font-weight="600">数字人</text>
 <path d="M191 481.5h15M206 481.5v0" fill="none" stroke="#a0aec0" stroke-width="2"/>
 <path d="M206 481.5h13" fill="none" stroke="#a0aec0" stroke-width="2"/>
-<text x="227" y="486.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">数字人使用指南（待补充）</text>
+<text x="227" y="486.5" fill="#263a52" text-anchor="start" font-size="16" font-weight="400">数字人使用指南</text>
 <path d="M36 130V481.5" fill="none" stroke="#a0aec0" stroke-width="2"/>
 <path d="M466 234h16" fill="none" stroke="#a0aec0" stroke-width="2"/>
 <text x="489" y="240" fill="#106553" text-anchor="start" font-size="16" font-weight="600">AI Agent 应用</text>
