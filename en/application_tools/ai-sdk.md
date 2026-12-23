@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 2
 ---
 
 # SpacemiT AI SDK
@@ -59,11 +59,14 @@ git submodule update --init --recursive
 This repository aggregates all component source code using submodules.
 
 ```bash
+# update package source
+sudo apt update
+
 # load environment variables
 source build/envsetup.sh
 
 # build all applications
-# the first build may take longer because dependencies are installed automatically
+# The initial build may take longer, as dependencies for each component are installed automatically. Please wait for the build to complete.
 m
 ```
 

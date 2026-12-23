@@ -2,18 +2,6 @@
 sidebar_position: 2
 ---
 
-<!--
- * Copyright 2022-2023 SPACEMIT. All rights reserved.
- * Use of this source code is governed by a BSD-style license
- * that can be found in the LICENSE file.
- *
- * @Author: David(qiang.fu@spacemit.com)
- * @Date: 2026-05-12 20:12:39
- * @LastEditTime: 2026-05-16 00:00:00
- * @FilePath: \doc\docs-ai\zh\solutions\aicomputer_solution\demos\other\agentforce.md
- * @Description:
--->
-
 # 点将(AgentForce)
 
 **AgentForce（点将）** 是一个基于 Hermes Agent 和 OpenClaw 的 AI 数字员工管理平台，提供可视化的 Web 界面，让用户轻松创建、管理和与多个 AI 数字员工进行对话。每个数字员工拥有独立的性格、记忆和技能，可以自主学习并执行任务。

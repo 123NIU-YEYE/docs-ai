@@ -39,13 +39,6 @@ The application is built on a full speech pipeline — VAD, ASR, speaker diariza
 - **Local Storage**: File System Access API
 - **Visual Effects**: Motion V, OGL
 
-### Service Dependencies
-
-- **Speech Service**:
-  [Speech SDK](https://www.spacemit.com/community/document/info?lang=en&nodepath=ai/application_tools/speechsdk.md)
-- **Large Language Model Service**:
-  [LLM SDK](https://www.spacemit.com/community/document/info?lang=en&nodepath=ai/application_tools/llmsdk.md)
-
 ### System Architecture Diagram
 
 ![](../static/yumeet_en-1.png)

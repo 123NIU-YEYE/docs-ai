@@ -2,6 +2,10 @@ sidebar_position: 2
 
 # 4.2 Matrix Extension Instruction Set
 
+- [4.2.1 Instruction Set Overview](#421-instruction-set-overview)
+- [4.2.2 SpacemiT Instruction Set](#422-spacemit-instruction-set)
+- [4.2.3 Basic Usage](#423-basic-usage)
+
 ## 4.2.1 Instruction Set Overview
 
 The RISC-V Matrix Extension is designed to accelerate one of the most critical operations in AI workloads: matrix multiplication. The canonical form of this operation is:
@@ -21,7 +25,7 @@ Depending on how input and output operands are mapped to architectural registers
 
 ## 4.2.2 SpacemiT Instruction Set
 
-SpacemiT's custom matrix extension instruction set is based on the IME proposal. [See the full specification here](https://github.com/spacemit-com/riscv-ime-extension-spec).  
+SpacemiT's custom matrix extension instruction set is based on the IME proposal. [See the full specification here](./ime_extension.md).
 
 In the K1 core (with `vlen=256`), the matrix compute unit has a native tile shape of:  
 

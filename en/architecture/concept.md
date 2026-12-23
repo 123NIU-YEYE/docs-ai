@@ -2,6 +2,9 @@ sidebar_position: 1
 
 # 4.1 Design Philosophy
 
+- [4.1.1 Overview](#411-overview)
+- [4.1.2 Architectural Practice](#412-architectural-practice)
+
 ## 4.1.1 Overview
 
 To accelerate AI workloads, many chip vendors have introduced dedicated processor architectures such as GPGPUs, NPUs, and TPUs. When running scheduling logic and application code, these accelerators usually rely on a host CPU to work together, as shown below. As a result, systems often need complex heterogeneous scheduling mechanisms to handle data movement and synchronization between the CPU and the accelerator (XPU).

@@ -20,7 +20,7 @@ sidebar_position: 2
 
 ### Zenow
 
-**Zenow** is a locally deployed AI knowledge assistant desktop application. All data processing is performed locally to protect privacy and data security. It supports multi-model management, intelligent conversation, knowledge base question answering, voice interaction, and related capabilities.
+**Zenow** is a locally-run AI knowledge assistant desktop application. It supports multi-model management, intelligent conversation, knowledge base Q&A, and voice read-aloud.
 
 - [Zenow](zenow.md)
 
