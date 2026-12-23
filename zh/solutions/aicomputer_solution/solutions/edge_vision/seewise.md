@@ -1,16 +1,18 @@
+---
+sidebar_position: 2
+---
+
 <!--
  * Copyright 2022-2023 SPACEMIT. All rights reserved.
  * Use of this source code is governed by a BSD-style license
  * that can be found in the LICENSE file.
- * 
+ *
  * @Author: frank(shihuan.he@spacemit.com)
  * @Date: 2026-05-12 20:12:39
  * @LastEditTime: 2026-05-13 14:10:52
- * @FilePath: \doc\docs-ai\zh\solutions\aicomputer_solution\seewise.md
- * @Description: 
+ * @FilePath: \doc\docs-ai\zh\solutions\aicomputer_solution\solutions\edge_vision\seewise.md
+ * @Description:
 -->
-
-sidebar_position: 6
 
 # 见智(Seewise)
 
@@ -48,7 +50,7 @@ Seewise 采用客户端-服务器架构，分为三层：
 
 ### 系统架构图
 
-![](../static/seewise-1.png)
+![](../../../static/seewise-1.png)
 
 ## 安装与部署
 
@@ -64,7 +66,7 @@ Seewise 采用客户端-服务器架构，分为三层：
   sudo apt-get install -f
   ```
 
-![](../static/seewise-7.png)
+![](../../../static/seewise-7.png)
 
 - 安装后会自动创建并启用 `seewise-2.service`
 - 默认根目录：`~/.seewise-2`
@@ -78,7 +80,7 @@ Seewise 采用客户端-服务器架构，分为三层：
 - 桌面访问：
   点击左下角菜单搜索seewise或见智，点击图标跳转到对应网页。如下图
 
-![](../static/seewise-2.png)
+![](../../../static/seewise-2.png)
 
 ## 模型下载与参数配置
 
@@ -91,7 +93,7 @@ Seewise 采用客户端-服务器架构，分为三层：
   - Embedding：`~/.seewise-2/models/embedding/`
   - Rerank：`~/.seewise-2/models/rerank/`
 - 建议优先选择推荐模型。
-  ![](../static/seewise-5.jpg)
+  ![](../../../static/seewise-5.jpg)
 
 ### 参数配置
 
@@ -100,7 +102,7 @@ Seewise 采用客户端-服务器架构，分为三层：
 - 图片大小配置：输入模型的图片大小，决定了保留细节的多少和推理时间，输入越大，推理时间越长
 - 检索参数配置：决定检索策略，是否开启rerank等
 
-![](../static/seewise-6.jpg)
+![](../../../static/seewise-6.jpg)
 
 ## 视频上传与 RTSP 检索流程
 
@@ -121,7 +123,7 @@ Seewise 采用客户端-服务器架构，分为三层：
 4. 实时通过 WebSocket 向前端推送处理进度
 5. 完成后帧数据写入数据库和向量索引
 
-![](../static/seewise-3.jpg)
+![](../../../static/seewise-3.jpg)
 
 ### 搜索流程
 
@@ -131,7 +133,7 @@ Seewise 采用客户端-服务器架构，分为三层：
    （注：配合设置页面的检索配置使用）
 4. 需注意的是，当前因环境限制，暂不支持在处理视频时同步进行搜索
 
-![](../static/seewise-4.jpg)
+![](../../../static/seewise-4.jpg)
 
 应用内置了两个视频及其关键帧语义，用于快速演示相关度搜索等场景。
 
