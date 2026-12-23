@@ -13,12 +13,12 @@ sidebar_position: 3
 
 # Application Software Stack
 
-## AI SDK
+## AI INFRA
+SpacemiT AI INFRA is an AI foundation inference platform built for SpacemiT K-series chips. AI SDK is part of the AI INFRA platform.
 
+- [AI INFRA](ai-infra.md)
+
+## AI SDK
 SpacemiT AI SDK is an AI application development kit built for SpacemiT K-series chips. While preserving its original multimodal capability components, it further extends upward to support application forms such as Agents, AI Robots, and AI Computers, providing unified capability encapsulation and interface integration.
 
 - [AI SDK](ai-sdk.md)
-- [LLM SDK](llmsdk.md)
-  > Note: Temp version, to be merged into AI SDK later
-- [Speech SDK](speechsdk.md)
-  > Note: Temp version, to be merged into AI SDK later

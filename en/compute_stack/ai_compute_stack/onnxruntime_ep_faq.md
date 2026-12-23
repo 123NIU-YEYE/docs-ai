@@ -2,6 +2,9 @@ sidebar_position: 3
 
 # ONNXRuntime EP FAQ
 
+- [Performance Issues](#performance-issues)
+- [Accuracy Issues](#accuracy-issues)
+
 ## Performance Issues
 
 **Q: How can multiple models share and reuse compute resources?**  

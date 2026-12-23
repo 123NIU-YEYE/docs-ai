@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title description">
+  <title id="title">Zenow Local Service Architecture</title>
+  <desc id="description">The Zenow Electron app calls kb-sdk to handle knowledge base workflows and calls spacemit-ai-gateway to manage models and run inference. kb-sdk calls the Gateway's Embed and Rerank APIs. Knowledge base data and model files are stored locally.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#52657a" />
+    </marker>
+    <style>
+      .title { font: 700 30px "Noto Sans", "Segoe UI", sans-serif; fill: #172b4d; }
+      .heading { font: 700 22px "Noto Sans", "Segoe UI", sans-serif; fill: #172b4d; }
+      .body { font: 400 17px "Noto Sans", "Segoe UI", sans-serif; fill: #344563; }
+      .label { font: 600 15px "Noto Sans", "Segoe UI", sans-serif; fill: #42526e; }
+      .node { fill: #ffffff; stroke: #8293a8; stroke-width: 2; rx: 16; }
+      .app { fill: #eaf2ff; stroke: #4c79c8; }
+      .sdk { fill: #eef8f3; stroke: #4d9b73; }
+      .gateway { fill: #fff5e6; stroke: #c68b32; }
+      .storage { fill: #f3f4f6; stroke: #8293a8; }
+      .arrow { fill: none; stroke: #52657a; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1200" height="700" fill="#f8fafc" rx="24" />
+  <text class="title" x="600" y="48" text-anchor="middle">Zenow Local Service Architecture</text>
+
+  <rect class="node app" x="330" y="78" width="540" height="135" />
+  <text class="heading" x="600" y="119" text-anchor="middle">Zenow Desktop App</text>
+  <text class="body" x="600" y="153" text-anchor="middle">Electron · React · TypeScript</text>
+  <text class="body" x="600" y="183" text-anchor="middle">Chat · Knowledge Base · Model Management</text>
+
+  <rect class="node sdk" x="75" y="320" width="470" height="175" />
+  <text class="heading" x="310" y="361" text-anchor="middle">kb-sdk Local Service</text>
+  <text class="body" x="310" y="398" text-anchor="middle">Document parsing and chunking</text>
+  <text class="body" x="310" y="429" text-anchor="middle">Vector retrieval · BM25 · Rerank orchestration</text>
+  <text class="body" x="310" y="460" text-anchor="middle">Retrieval results and prompt assembly</text>
+
+  <rect class="node gateway" x="655" y="320" width="470" height="175" />
+  <text class="heading" x="890" y="361" text-anchor="middle">spacemit-ai-gateway</text>
+  <text class="body" x="890" y="398" text-anchor="middle">Model catalog · Download · Load and unload</text>
+  <text class="body" x="890" y="429" text-anchor="middle">LLM · Embed · Rerank inference APIs</text>
+  <text class="body" x="890" y="460" text-anchor="middle">Local model service</text>
+
+  <path class="arrow" d="M 455 213 C 410 260, 370 270, 335 315" />
+  <text class="label" x="352" y="260" text-anchor="middle">Knowledge base workflow</text>
+  <path class="arrow" d="M 745 213 C 790 260, 830 270, 865 315" />
+  <text class="label" x="846" y="260" text-anchor="middle">LLM requests and model management</text>
+  <path class="arrow" d="M 545 408 L 650 408" />
+  <text class="label" x="598" y="393" text-anchor="middle">Embed · Rerank</text>
+
+  <rect class="node storage" x="75" y="560" width="470" height="95" />
+  <text class="heading" x="310" y="600" text-anchor="middle">Local SQLite</text>
+  <text class="body" x="310" y="630" text-anchor="middle">Knowledge base, document chunks, and vector data</text>
+
+  <rect class="node storage" x="655" y="560" width="470" height="95" />
+  <text class="heading" x="890" y="600" text-anchor="middle">Local Model Storage</text>
+  <text class="body" x="890" y="630" text-anchor="middle">Model files managed by the Gateway</text>
+
+  <path class="arrow" d="M 310 495 L 310 555" />
+  <path class="arrow" d="M 890 495 L 890 555" />
+</svg>

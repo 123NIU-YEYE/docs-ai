@@ -4,14 +4,15 @@ sidebar_position: 3
 
 # Zenow
 
-**Zenow** is a locally-run AI knowledge assistant desktop application. All data processing occurs on-device, ensuring complete privacy — no data ever leaves the machine. It supports multi-model management, intelligent conversations, knowledge base Q&A, and voice interaction.
+**Zenow** is a locally-run AI knowledge assistant desktop application. All data processing is performed locally to fully protect your privacy and data security. It supports multi-model management, intelligent conversations, knowledge base Q&A, and other capabilities.
 
 ## Key Features
 
-- **Privacy-first**: All data is processed locally and never uploaded to the cloud.
-- **Multi-model support**: Run LLM, Embedding, and Reranking models simultaneously.
+- **Privacy protection**: All data is processed locally and never uploaded to the cloud.
+- **Multi-model management**: Manage LLM, Embed, and Rerank models, loading and invoking them on demand.
+- **Asynchronous model loading**: LLM, Embed, and Rerank models can load independently without blocking each other; only one LLM runs at a time.
 - **Knowledge base Q&A**: Perform intelligent Q&A over your local documents.
-- **Multi-turn conversations**: Maintain contextual memory across continuous dialogue sessions.
+- **Multi-turn conversations**: Continuous conversations that retain contextual memory.
 
 ## Platform Support
 
@@ -28,30 +29,29 @@ sidebar_position: 3
 
 ### Core Technology Stack
 
-Zenow is built on the following technologies:
-
-- **[LLM SDK](https://www.spacemit.com/community/document/info?lang=en&nodepath=ai/application_tools/llmsdk.md)** — Large language model inference engine
-  - Multi-turn dialogue
-  - Knowledge base Q&A
+Zenow coordinates local services to handle conversations and knowledge base Q&A:
 
 - **Frontend**
   - Electron — Cross-platform desktop application framework
   - React + TypeScript — User interface
   - Vite — Build tooling
 
-- **Backend**
-  - FastAPI — High-performance API service
-  - Python — Runtime environment
-  - SQLite — Local data storage
+- **Knowledge base orchestration**
+  - `kb-sdk` — Python local service responsible for document processing, retrieval, and knowledge base Q&A orchestration
+- **Model service**
+  - `spacemit-ai-gateway` — Manages model catalog, downloads, loading, and inference
+- **Local data**
+  - SQLite — Stores knowledge base and retrieval data, accessed jointly by Zenow and `kb-sdk`
 
 ### System Architecture Diagram
 
-![System architecture diagram](../static/zenow_26.png)
+![Zenow local service architecture](../static/zenow_architecture.svg)
 
 ### Data Flow
 
-1. **Chat flow**: User input → Frontend → Backend session manager → LLM Server → Streaming response
-2. **Knowledge base Q&A**: User query → Embed initial retrieval → Weighted fusion (Embed + BM25 + Rerank) → LLM generates answer
+1. **Standard chat**: Zenow sends requests to the local `spacemit-ai-gateway`, which generates a streaming reply using the LLM.
+2. **Knowledge base Q&A**: Zenow calls the local `kb-sdk` to orchestrate document processing, Embed retrieval, BM25, Rerank, and prompt assembly, then calls the Gateway's LLM to generate the answer.
+3. **Data and models**: Knowledge base data is stored in local SQLite. Model files and inference services are managed by the Gateway.
 
 ## Installation
 
@@ -98,6 +98,8 @@ Once a model has downloaded, click its name again to start it. Model status is i
 
 ![](../static/zenow_4_en.jpg)
 
+LLM, Embed, and Rerank models load independently by model type, and the loading processes do not block each other. When selecting another model, the current loading process can finish before switching. When the application is closed, Zenow unloads the models it started.
+
 > ⚠️ **Important**: To use the full knowledge base feature, download and start at least one model of each type:
 > - **LLM model** — Generates conversational responses
 > - **Embed model** — Encodes text into vector representations
@@ -116,7 +118,7 @@ Once a model has downloaded, click its name again to start it. Model status is i
 
 ![](../static/zenow_13_en.jpg)
 
-The application automatically creates a conversation session and supports multi-turn dialogue with persistent context memory.
+The application automatically creates a conversation session and supports multi-turn dialogue with persistent context memory, and displays the token generation speed during streaming output.
 
 ![](../static/zenow_19_en.jpg)
 
@@ -186,7 +188,7 @@ Knowledge base Q&A uses a two-stage retrieval and weighted fusion strategy. The 
 **LLM Client Parameters (RAG mode)**
 - **Temperature**: Default: `0` (deterministic output).
 - **Repeat Penalty**: Default: `1.1`.
-- **Max Tokens**: Default: `120`.
+- **Max Tokens**: Default: `512`.
 
 **Retrieval Parameters**
 
@@ -197,7 +199,8 @@ Knowledge base Q&A uses a two-stage retrieval and weighted fusion strategy. The 
 
 - **Initial K** (initial retrieval count)
   - Number of candidate documents retrieved in the first-stage Embed vector search.
-  - Default: `10`. Range: `5–100`.
+  - Default: `20`. 
+  - Range: `5–100`.
   - Higher values improve recall but increase computational cost.
 
 - **Min Similarity** (minimum similarity threshold)
