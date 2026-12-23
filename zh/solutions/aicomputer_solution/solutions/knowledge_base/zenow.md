@@ -1,4 +1,6 @@
-sidebar_position: 3
+---
+sidebar_position: 1
+---
 
 # 知了（Zenow）
 
@@ -43,7 +45,7 @@ sidebar_position: 3
 
 ### 系统架构图
 
-![知了（Zenow）本地服务架构](../static/zenow_architecture.svg)
+![知了（Zenow）本地服务架构](../../../static/zenow_architecture.svg)
 
 
 ### 工作流程
@@ -67,7 +69,7 @@ sudo apt install zenow
 
 点击左下角菜单，搜索 **zenow** 或 **知了**，点击启动。
 
-![](../static/zenow_1.jpg)
+![](../../../static/zenow_1.jpg)
 
 > 💡 **小贴士**：右键应用图标选择”添加到桌面”并信任，方便下次快速启动。
 
@@ -79,11 +81,11 @@ sudo apt install zenow
 2. 在模型列表中选择需要的模型
 3. 点击模型名称开始下载
 
-![](../static/zenow_2.png)
+![](../../../static/zenow_2.png)
 
 支持同时下载多个模型：
 
-![](../static/zenow_3.png)
+![](../../../static/zenow_3.png)
 
 ### 3. 启动模型
 
@@ -93,7 +95,7 @@ sudo apt install zenow
 - **黄灯**：模型启动中
 - **绿灯**：模型已就绪
 
-![](../static/zenow_4.png)
+![](../../../static/zenow_4.png)
 
 LLM、Embed 和 Rerank 按模型类型独立加载，加载过程互不阻塞。选择其他模型时，当前加载过程可以继续完成后再切换。关闭应用时，Zenow 会卸载由它启动的模型。
 
@@ -112,11 +114,11 @@ LLM、Embed 和 Rerank 按模型类型独立加载，加载过程互不阻塞。
 2. 确认 LLM 模型状态为绿灯
 3. 在输入框输入问题，按回车或点击发送按钮
 
-![](../static/zenow_13.png)
+![](../../../static/zenow_13.png)
 
 应用会自动创建对话会话，支持多轮连续对话，保持上下文记忆，并在流式输出期间显示生成 token 速度。
 
-![](../static/zenow_19.png)
+![](../../../static/zenow_19.png)
 
 
 ### 知识库管理
@@ -124,7 +126,7 @@ LLM、Embed 和 Rerank 按模型类型独立加载，加载过程互不阻塞。
 #### 预置知识库
 
 1. 知识库默认预置了spacemit知识库，可以用于询问知识库内有的东西的相关问题，如k3的算力
-![](../static/zenow_27.png)
+![](../../../static/zenow_27.png)
 
 
 #### 创建知识库
@@ -134,7 +136,7 @@ LLM、Embed 和 Rerank 按模型类型独立加载，加载过程互不阻塞。
 2. 点击**新建知识库**按钮
 3. 填写知识库名称和简介
 4. 可选择自定义头像
-![](../static/zenow_20.png)
+![](../../../static/zenow_20.png)
 
 #### 导入文档
 
@@ -144,11 +146,11 @@ LLM、Embed 和 Rerank 按模型类型独立加载，加载过程互不阻塞。
 4. 等待文档处理完成
 5. 如果文档未向量完离开该页面，会有弹窗，此时点击继续向量化耐心等待向量化完成
 
-![](../static/zenow_5.png)
-![](../static/zenow_7.png)
-![](../static/zenow_8.png)
-![](../static/zenow_11.png)
-![](../static/zenow_12.png)
+![](../../../static/zenow_5.png)
+![](../../../static/zenow_7.png)
+![](../../../static/zenow_8.png)
+![](../../../static/zenow_11.png)
+![](../../../static/zenow_12.png)
 
 
 
@@ -158,14 +160,14 @@ LLM、Embed 和 Rerank 按模型类型独立加载，加载过程互不阻塞。
 2. 在输入框中，输入@，接着在选择栏中选择要使用的知识库
 3. 输入问题，并按回车，AI 将基于知识库内容回答
 
-![](../static/zenow_14.png)
-![](../static/zenow_15.png)
-![](../static/zenow_16.png)
+![](../../../static/zenow_14.png)
+![](../../../static/zenow_15.png)
+![](../../../static/zenow_16.png)
 
 ## 高级设置
 
 ### 对话参数
-![](../static/zenow_24.png)
+![](../../../static/zenow_24.png)
 
 在设置页面可以调整 LLM 模型的生成参数：
 
@@ -180,7 +182,7 @@ LLM、Embed 和 Rerank 按模型类型独立加载，加载过程互不阻塞。
 
 ### RAG 参数
 
-![](../static/zenow_25.png)
+![](../../../static/zenow_25.png)
 
 知识库问答使用两阶段检索 + 加权融合策略，可调整以下参数：
 

@@ -1,15 +1,18 @@
+---
+sidebar_position: 3
+---
+
 <!--
  * Copyright 2022-2023 SPACEMIT. All rights reserved.
  * Use of this source code is governed by a BSD-style license
  * that can be found in the LICENSE file.
- * 
+ *
  * @Author: David(qiang.fu@spacemit.com)
  * @Date: 2026-05-12 20:12:39
  * @LastEditTime: 2026-05-16 00:00:00
- * @FilePath: \doc\docs-ai\zh\solutions\aicomputer_solution\hermes.md
- * @Description: 
+ * @FilePath: \doc\docs-ai\zh\solutions\aicomputer_solution\demos\ai_agent\hermes.md
+ * @Description:
 -->
-sidebar_position: 11
 
 # Hermes Agent(云端算力)
 
@@ -38,7 +41,7 @@ sudo apt install hermes-agent
 ```
 
 安装完成后即可直接运行 `hermes` 命令，无需额外配置环境。
-![alt text](../static/hermes/hermes-agent.png)
+![alt text](../../../static/hermes/hermes-agent.png)
 
 ### 方式二：源码安装（开发者）
 

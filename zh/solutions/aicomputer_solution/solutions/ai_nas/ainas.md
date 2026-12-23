@@ -1,6 +1,9 @@
-sidebar_position: 2
+---
+title: AI NAS 开发指南
+sidebar_position: 1
+---
 
-# AI NAS
+# AI NAS 开发指南
 
 **NAS**(Network Attached Storage)是以网络协议对外提供文件、对象、备份、媒体与应用服务的专用存储设备。**AI NAS**（AI Network Attached Storage）是在传统 NAS 存储功能基础上，融合本地 AI 推理能力的新型存储设备。区别于传统 NAS 仅提供文件存储与共享服务，AI NAS 可在本地完成图像识别、视频分析、智能检索、多模态问答等 AI 任务，数据无需上传云端，兼顾隐私保护与低延迟响应。
 
@@ -28,7 +31,7 @@ sidebar_position: 2
 
 ### 系统架构图
 
-![系统架构图](../static/ainas-arch.png)
+![系统架构图](../../../static/ainas-arch.png)
 
 ## 开发环境
 
@@ -996,7 +999,7 @@ OpenMediaVault（简称 OMV）是一个基于 Debian Linux 的开源网络附加
 [Bianbu OMV开发说明文档](https://gitee.com/bianbu/nas-docs)
 
 基于Bianbu系统移植的openmediavault
-![基于Bianbu系统移植的openmediavault](../static/ainas-openmediavault.png)
+![基于Bianbu系统移植的openmediavault](../../../static/ainas-openmediavault.png)
 
 ### CasaOS
 
@@ -1008,7 +1011,7 @@ CasaOS 是由国内团队 IceWhale Technology（冰鲸科技） 开发的开源�
 [CasaOS开发说明文档](https://wiki.casaos.io/zh/contribute/development)
 
 基于Bianbu系统移植的CasaOS
-![基于Bianbu系统移植的CasaOS](../static/ainas-casaos.png)
+![基于Bianbu系统移植的CasaOS](../../../static/ainas-casaos.png)
 
 
 ## 技术支持
