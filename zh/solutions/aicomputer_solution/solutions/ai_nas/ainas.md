@@ -22,10 +22,10 @@ sidebar_position: 1
 | -------------------- | -------- |
 | K1 Buildroot         | ✅ 支持 |
 | K1 OpenHarmony       | ❌ 不支持 |
-| K1 Bianbu LXQT/GNOME | ✅ 支持 |
+| K1 Bianbu LXQt/GNOME | ✅ 支持 |
 | K3 Buildroot         | ✅ 支持 |
 | K3 OpenHarmony       | ❌ 不支持 |
-| K3 Bianbu LXQT/GNOME | ✅ 支持   |
+| K3 Bianbu LXQt/GNOME | ✅ 支持   |
 
 ## 技术架构
 
@@ -41,23 +41,23 @@ sidebar_position: 1
 | Debian | 功能验证、应用生态、高配产品 | APT/OMV/Docker 生态完整，开发便捷 |
 
 
-### Buildroot开发环境
+### Buildroot 开发环境
 
 基于 Buildroot 构建的 Linux SDK，适配 SpacemiT K 系列芯片。包含监管程序接口（OpenSBI）、引导加载程序（U-Boot/UEFI）、Linux 内核、根文件系统（包含各种中间件和库）以及示例等。其目标是为客户提供处理器 Linux 支持，并且可以开发驱动或应用。
 
 #### K1 Buildroot
 
-[K1 Buildroot开发资料](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k1_buildroot)
+[K1 Buildroot 开发资料](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k1_buildroot)
 
-[K1 Buildroot下载源码](https://www.spacemit.com/community/resources-download/SDK/K1/Buildroot)
+[K1 Buildroot 源码下载](https://www.spacemit.com/community/resources-download/SDK/K1/Buildroot)
 
 #### K3 Buildroot
 
-[K3 Buildroot开发资料](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k3_buildroot)
+[K3 Buildroot 开发资料](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k3_buildroot)
 
-[K3 Buildroot下载源码](https://www.spacemit.com/community/resources-download/SDK/K3/Buildroot)
+[K3 Buildroot 源码下载](https://www.spacemit.com/community/resources-download/SDK/K3/Buildroot)
 
-### Debian开发环境
+### Debian 开发环境
 
 Debian 开发环境基于 Bianbu OS（SpacemiT 官方 Debian 衍生发行版），Bianbu 是为 RISC-V 架构的处理器深度优化的操作系统，基于 Ubuntu 社区源码构建，为进迭时空 AI CPU 提供系统底座。Bianbu 为开发者和用户提供以下版本镜像：
 - **GNOME 桌面版本**：原生桌面版，预装 GNOME Shell 桌面环境、Chromium、LibreOffice、MPV 等应用。
@@ -66,7 +66,7 @@ Debian 开发环境基于 Bianbu OS（SpacemiT 官方 Debian 衍生发行版）�
 
 Debian NAS方案基于Bianbu Minimal版本开发，其中K1 Bianbu 2.0基于Ubuntu 24.04社区版本构建，K3 Bianbu 4.0基于Ubuntu 26.04社区版本构建。
 
-Bianbu开发环境和Buildroot开发环境共用bsp源码。
+Bianbu开发环境和Buildroot 开发环境共用bsp源码。
 
 #### K1 Bianbu 镜像
 
@@ -76,42 +76,42 @@ Bianbu开发环境和Buildroot开发环境共用bsp源码。
 
 [K3 Bianbu Minimal镜像](https://spacemit.com/community/resources-download/Images%20Collects/K3/Bianbu)
 
-#### 定制镜像ROOTFS
+#### 定制镜像的根文件系统（RootFS）
 
-[Bianbu ROOTFS制作](https://spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/bianbu/system_integration)
+[制作 Bianbu 根文件系统](https://spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/bianbu/system_integration)
 
 
 ## 多媒体功能开发
 
-Spacemit平台的 VPU 基于 V4L2 框架实现，具有硬件视频编解码功能。
+SpacemiT 平台的 VPU 基于 V4L2 框架实现，具有硬件视频编解码功能。
 - **解码格式**：H.264 / HEVC / VP8 / VP9 / MJPEG / MPEG-4
 - **编码格式**：H.264 / HEVC / VP8 / VP9 / MJPEG
 
-### FFMPEG用户使用指南
+### FFmpeg 用户使用指南
 
-[FFMPEG用户使用指南](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k3_buildroot/media/ffmpeg_user_guide.md)
+[FFmpeg 用户使用指南](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k3_buildroot/media/ffmpeg_user_guide.md)
 
-### Gstreamer用户使用指南
+### GStreamer 用户使用指南
 
-[Gstreamer 用户使用指南](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k3_buildroot/media/gstreamer_user_guide.md)
+[GStreamer 用户使用指南](https://www.spacemit.com/community/document/info?lang=zh&nodepath=software/SDK/buildroot/k3_buildroot/media/gstreamer_user_guide.md)
 
 ## AI 功能开发
 
 ### AI 开发环境
 
-#### Buildroot AI开发环境
+#### Buildroot AI 开发环境
 
-Buildroot发布版本已集成llama.cpp，spacemit-onnxruntime。
+Buildroot 发布版本已集成 llama.cpp 和 spacemit-onnxruntime。
 
-#### Bianbu AI开发环境
+#### Bianbu AI 开发环境
 
-安装llama.cpp
+安装 llama.cpp
 ```bash
 sudo apt update
 sudo apt install llama.cpp-tools-spacemit
 ```
 
-安装spacemit-onnxruntime
+安装 spacemit-onnxruntime
 ```bash
 sudo apt-get update
 sudo apt-get install -y spacemit-onnxruntime libopencv-dev python3-spacemit-ort python3-pillow python3-matplotlib python3-opencv
@@ -119,7 +119,7 @@ sudo apt-get install -y spacemit-onnxruntime libopencv-dev python3-spacemit-ort 
 
 ### AI 功能
 
-AI NAS可参考Spacemit平台的智算平台[AI SDK](https://www.spacemit.com/community/document/info?lang=zh&nodepath=ai/application_tools/ai-sdk.md)，实现以下AI功能。
+AI NAS可参考SpacemiT 平台的智算平台[AI SDK](https://www.spacemit.com/community/document/info?lang=zh&nodepath=ai/application_tools/ai-sdk.md)，实现以下AI功能。
 
 #### 智能媒体库
 
@@ -128,7 +128,7 @@ AI NAS可参考Spacemit平台的智算平台[AI SDK](https://www.spacemit.com/co
 - **相册能力**：人物聚类、场景标签、重复图片识别、自然语言检索。
 - **媒体问答**：VLM 根据图片生成描述，支持“这张图里有什么”“找出有猫的照片”等查询。
 
-#### 私有知识库与RAG
+#### 私有知识库与 RAG
 
 - **文档接入**：PDF、TXT、Markdown、Office 文档、图片 OCR 后文本。
 - **向量化**：按共享目录、用户、项目或标签生成知识库。
@@ -143,7 +143,7 @@ AI NAS可参考Spacemit平台的智算平台[AI SDK](https://www.spacemit.com/co
 - **VAD**：语音活动检测，减少静音片段处理。
 - **Voiceprint/说话人分离**：用于多说话人会议记录和家庭成员识别。
 
-#### 本地AI助理
+#### 本地 AI 助理
 
 - **本地聊天**：LLM SDK、llama-server 或 Ollama 提供 OpenAI 兼容或 REST API。
 - **模型管理**：下载、取消下载、启动、停止、切换当前模型、查询服务状态。
@@ -325,7 +325,7 @@ mkdir -p /srv/pool1/test
 
 #### dd 基础顺序读写
 
-`dd` 适合快速冒烟测试，优点是系统自带概率高；缺点是指标较少，不能替代 fio/iozone/vdbench。
+使用 `dd` 可快速检查文件系统的顺序读写性能。需要评估随机访问、并发吞吐或延迟分布时，请使用 fio、iozone 或 vdbench。
 
 文件系统顺序写：
 
@@ -806,7 +806,7 @@ python3 -m xslim -c models/inswapper/xslim_quant/det_10g.xslim.int8.json
 python3 -m xslim -c models/inswapper/xslim_quant/w600k_r50.xslim.int8.json
 ```
 
-XSlim + SpaceMIT EP 配置
+XSlim + SpacemiT EP 配置
 
 ```bash
 # InsightFace INSwapper demo with XSlim INT8 detector/recognizer and SpaceMIT EP.
@@ -845,7 +845,7 @@ inswapper vision/examples/inswapper/config/inswapper.yaml \
   --output /home/bianbu/codex/ai-sdk/inswapper_result.jpg
 ```
 
-XSlim INT8 + SpaceMIT EP 验证
+XSlim INT8 + SpacemiT EP 验证
 
 ```bash
 source build/envsetup.sh
@@ -855,8 +855,9 @@ inswapper vision/examples/inswapper/config/inswapper_xslim_int8_spacemit.yaml \
 
 ## 第三方应用移植
 
-### Jellyfin移植示例
-Jellyfin 是一个开源的媒体服务器，支持电影、电视剧、音乐、图书、照片等多种媒体类型。支持多端访问，支持多用户账号。Jellyfin 官方不提供 RISC-V 预编译包，基于bianbu 4.0 系统移植Jellyfin（版本jellyfin v10.11.11）
+### Jellyfin 移植示例
+
+Jellyfin 是开源媒体服务器，支持多用户从不同设备访问电影、音乐、图书和照片。下文以 Jellyfin v10.11.11 为例，介绍在 Bianbu 4.0 上移植 RISC-V 版本的流程。
 
 下载dotnet riscv64预编译包
 
@@ -871,7 +872,7 @@ sudo mkdir -p /usr/local/dotnet
 tar -zxvf dotnet-sdk-9.0.100-linux-riscv64-gcc-ubuntu-24.04.tar.gz -C /usr/local/dotnet
 ```
 
-移植SkiaSharp
+移植 SkiaSharp
 
 ```bash
 git clone --depth 1 -b v3.116.1 https://github.com/mono/SkiaSharp.git
@@ -885,14 +886,14 @@ python3 tools/git-sync-deps
 [编译参考文档](https://github.com/mono/SkiaSharp/blob/main/documentation/dev/building-linux.md)
 
 
-移植Jellyfin web
+移植 Jellyfin Web 前端
 
 ```bash
 git clone https://github.com/jellyfin/jellyfin-web.git
 git checkout tags/v10.11.11
 ```
 
-移植Jellyfin server
+移植 Jellyfin 服务端
 
 ```bash
 git clone https://github.com/jellyfin/jellyfin.git
@@ -905,13 +906,13 @@ git checkout tags/v10.11.11
 rsync -a --delete /tmp/jellyfin-publish/ /opt/jellyfin/bin/
 ```
 
-启动Jellyfin server
+启动 Jellyfin 服务端
 
 ```bash
 sudo systemctl start jellyfin
 ```
 
-构建Docker
+构建 Docker 镜像
 
 目录结构
 
@@ -987,7 +988,7 @@ ENTRYPOINT ["/opt/dotnet/dotnet", "/opt/jellyfin/bin/jellyfin.dll", \
 ```
 
 
-## 开源NAS系统
+## 开源 NAS 系统
 
 ### OpenMediaVault
 

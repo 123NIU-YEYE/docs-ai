@@ -11,7 +11,7 @@ sidebar_position: 4
 
 ## 平台支持
 
-当前仅在 K3 Bianbu LXQT 上完成验证，其他设备与平台将在近期完成支持验证。
+本文的安装和运行步骤已在 K3 的 Bianbu LXQt 桌面环境中验证。
 
 ## 1. 安装
 
@@ -47,7 +47,7 @@ npm install --save-exact @deepseek-ai/dsh@0.1.0-rc.6
 
 ### 1.3 运行
 
-安装完成后，可直接运行以下命令启动 deepseek harness 的 Web UI
+执行以下命令启动 DeepSeek Harness 的 Web 服务。
 
 ```
 node --expose-internals "$HOME/deepseek-harness-k3/node_modules/.bin/dsh" web
@@ -64,19 +64,15 @@ dsh web: http://127.0.0.1:3080
 http://127.0.0.1:3080
 ```
 
-即可访问 deepseek harness 的 Web UI 界面，配置完 API Key 后快乐玩耍吧 ^_^
+在 Web 界面中配置 API Key，然后新建会话并发送一条测试消息。收到回复后，即可开始使用。
 
-![](../../../static/ds_harness_00.png)
+![DeepSeek Harness 的 Web 交互界面](../../../static/ds_harness_00.png)
 
-> 若您希望将 Deepseek Harness 创建为系统命令以方便后续快速启用，可参照附录章节进行配置。
-
-## 2. 将 K3 本地AI模型能力配置为 DSH 的插件
-
-> 即将上线，敬请期待。
+如需在任意目录启动 DeepSeek Harness，请按附录中的步骤创建用户级命令 `dsh`。
 
 ## 附录
 
-### 创建`dsh` 命令
+### 创建 `dsh` 命令
 
 执行下面的命令，创建用户级 `dsh` 命令：
 

@@ -9,7 +9,7 @@ sidebar_position: 1
 ## 产品特点
 
 - **多路并行分析**：支持 4、9、12 路视频网格显示和逐通道统计
-- **硬件加速**：使用 MPP/VPU 解码、GPU OpenCL 前处理和 SpaceMIT EP 推理
+- **硬件加速**：使用 MPP/VPU 解码、GPU OpenCL 前处理和 SpacemiT EP 推理
 - **低复制流水线**：OpenCL 直接导入 NV12 dma-buf，并通过预分配 tensor 槽向 ORT 交付数据
 - **过载保护**：每通道采用 latest-only 队列和跨通道轮询，负载较高时优先处理新帧
 - **多模型支持**：支持目标检测、人脸、手势、火焰、姿态估计和实例分割模型
@@ -168,7 +168,7 @@ yolo-demo
 - **检测数**：当前帧保留的检测目标数量
 - **延迟（ms）**：当前帧在解码队列、前处理、推理和后处理各阶段的累计耗时
 
-![](../../../static/multi_stream_vision/mul-stream-video.png)
+![多路视频检测画面和通道统计](../../../static/multi_stream_vision/mul-stream-video.png)
 
 > 💡 **提示**：统计值会随模型、视频内容、通道数、显示模式、系统负载和散热状态变化，截图中的数据仅表示当次实机运行状态。
 
@@ -211,7 +211,7 @@ sudo ./scripts/download_models.sh /usr/share/yolo-demo
 
 取消勾选 **启用视频显示** 后，应用将隐藏视频网格，仅显示控制面板和运行统计。推理流水线会继续运行，但不再构造显示帧或上传 OpenGL 纹理，可减少 GPU 和 DDR 带宽占用。
 
-![](../../../static/multi_stream_vision/mul-stream-stats.png)
+![关闭视频显示后的统计界面](../../../static/multi_stream_vision/mul-stream-stats.png)
 
 需要恢复视频时，再次勾选 **启用视频显示**。
 
@@ -293,10 +293,10 @@ inference:
 - **conf_threshold**：置信度阈值；调高可减少低置信度结果
 - **iou_threshold**：NMS 的 IoU 阈值
 - **num_sessions**：并行 ORT Session 数量
-- **intra_threads**：每个 Session 使用的 SpaceMIT EP 线程数
+- **intra_threads**：每个 Session 使用的 SpacemiT EP 线程数
 - **infer_fps**：算法目标帧率；设为 0 时每个解码帧都进入算法通路
 
-SpaceMIT EP 会为推理线程申请 TCM，当前配置应满足：
+SpacemiT EP 会为推理线程申请 TCM，当前配置应满足：
 
 ```text
 num_sessions × intra_threads <= 8
@@ -348,7 +348,7 @@ performance:
 以下字段可能仍出现在 YAML 中，但当前执行路径尚未使用：
 
 - `inference.num_threads`
-- `inference.providers`：当前始终尝试初始化 SpaceMIT EP
+- `inference.providers`：当前始终尝试初始化 SpacemiT EP
 - `inference.queue_size`：实际输入和 ready 队列采用固定的 latest-only 深度
 - `inference.skip_frames`
 - `postprocess.nms_type`：当前使用 OpenCV class-aware `NMSBoxes`

@@ -2,9 +2,9 @@
 sidebar_position: 2
 ---
 
-# 点将(AgentForce)
+# 点将（Agentforce）
 
-**AgentForce（点将）** 是一个基于 Hermes Agent 和 OpenClaw 的 AI 数字员工管理平台，提供可视化的 Web 界面，让用户轻松创建、管理和与多个 AI 数字员工进行对话。每个数字员工拥有独立的性格、记忆和技能，可以自主学习并执行任务。
+**点将（Agentforce）** 是基于 Hermes Agent 和 OpenClaw 的数字员工管理平台。用户可以在 Web 界面中创建数字员工，分别配置角色、记忆和技能，并通过对话分配任务。
 
 ## 平台支持情况
 
@@ -12,10 +12,10 @@ sidebar_position: 2
 | --------------------- | --------- |
 | K1 Buildroot          | ❌ 不支持 |
 | K1 OpenHarmony        | ❌ 不支持 |
-| K1 Bianbu LXQT/GNOME  | ✅ 支持   |
+| K1 Bianbu LXQt/GNOME  | ✅ 支持   |
 | K3 Buildroot          | ❌ 不支持 |
 | K3 OpenHarmony        | ❌ 不支持 |
-| K3 Bianbu LXQT/GNOME  | ✅ 支持   |
+| K3 Bianbu LXQt/GNOME  | ✅ 支持   |
 
 ## 产品特点
 
@@ -30,9 +30,9 @@ sidebar_position: 2
 
 ## 技术架构
 
-AgentForce 采用前后端分离架构：
+Agentforce 采用前后端分离架构：
 
-![alt text](../../../static/agentforce/agentforce-arch.png)
+![点将前端、后端与智能体服务的关系](../../../static/agentforce/agentforce-arch.png)
 
 ```
 浏览器（Vue 3 + Vite 前端）
@@ -69,13 +69,13 @@ sudo apt install bianbu-agentforce
 
 ### 方式二：源码安装（开发者）
 
-适用于需要修改代码或参与开发的场景。
+源码安装适用于已获得项目仓库访问权限的开发者。没有源码访问权限时，请使用上面的 APT 安装方式。
 
-#### 1. 克隆仓库
+#### 1. 获取源码
+
+使用项目维护者提供的仓库地址克隆项目，进入源码根目录后切换到 `hermesClaw` 分支。
 
 ```bash
-git clone git@gitlab.dc.com:bianbu/ai/agentforce.git
-cd agentforce
 git checkout hermesClaw
 ```
 
@@ -100,7 +100,7 @@ HERMES_WEBUI_HOST=0.0.0.0 HERMES_WEBUI_PASSWORD=your-secret python3 server.py
 
 ## 首次使用：引导式安装向导
 
-首次访问 `http://127.0.0.1:8787` 时，AgentForce 安装向导会自动启动，引导完成以下配置：
+通过 APT 安装后，在开发板上打开 `http://127.0.0.1:8881`。按上文从源码启动后端时，默认地址为 `http://127.0.0.1:8787`。首次访问时，按向导完成以下配置。
 
 1. **选择 Agent 平台** — 选择 Hermes Agent 或 OpenClaw
 2. **环境检测与安装** — 自动检测安装状态，支持一键安装（需输入 sudo 密码）
@@ -191,24 +191,22 @@ MINIMAX_CN_BASE_URL=https://api.minimaxi.com/v1
 - **技能与记忆**：查看和管理员工积累的技能和长期记忆
 - **定时任务**：创建和监控后台定时任务
 
-## 使用教程：K3 pico-ITX Bianbu OS LXQT 安装使用
+## 使用示例：在 K3 Pico-ITX 上配置数字员工
 
-本教程以 K3 pico-ITX 开发板 Bianbu OS LXQT 为例，演示完整的安装与使用流程。
+以下步骤适用于运行 Bianbu LXQt 的 K3 Pico-ITX 开发板。
 
-### 第一步：安装 AgentForce
+### 第一步：安装 Agentforce
 
-> **注意**：当前通过公司内部源安装，需要确保已配置内部源：`https://archive.bianbu.xyz/bianbu4` 对外发布后可直接安装
-
-打开终端，执行安装命令：
+请确认系统已启用与当前 Bianbu 版本匹配的公开软件源。可使用 `apt-cache policy bianbu-agentforce` 查看候选版本。若已完成安装，请直接进入第二步。
 
 ```bash
 sudo apt update
 sudo apt install bianbu-agentforce
 ```
 
-等待安装完成。相比原生 agent 手动安装，apt 方式更简易上手，全程自动化。
+安装完成后，按下一步打开管理页面。
 
-### 第二步：打开 AgentForce
+### 第二步：打开 Agentforce
 
 安装完成后，在浏览器中访问：
 
@@ -217,7 +215,7 @@ http://127.0.0.1:8881/#/onboarding
 ```
 
 页面将进入引导式安装向导。
-![AgentForce 安装向导](../../../static/agentforce/agentforce-onboarding.png)
+![Agentforce 安装向导](../../../static/agentforce/agentforce-onboarding.png)
 
 ### 第三步：安装 Agent 包
 
@@ -233,11 +231,11 @@ http://127.0.0.1:8881/#/onboarding
 
 | 项目 | 值 |
 | ---- | -- |
-| API Key | `sk-cp-vkEj751v_1aM***********************************` |
+| API Key | 服务商提供的 API Key |
 | Base URL | `https://api.minimax.com/v1` |
 | Model Name | `MiniMax-M2.7` |
 
-> 填入你自己的 API Key，或者直接留空点击 **下一步**，系统会自动分配默认 API Key 用于 demo 体验。
+> 请填写所选服务商提供的 API Key。如果当前环境支持体验密钥，请按页面提示操作。
 ![配置模型](../../../static/agentforce/agentforce-config-model.png)
 
 ![配置模型确认](../../../static/agentforce/agentforce-config-model2.png)
@@ -265,7 +263,7 @@ http://127.0.0.1:8881/#/onboarding
 
 **产品经理**
 
-> Q：帮我对某竞品做一次竞品调研，输出分析报告
+> 请对比以下产品的目标用户、核心功能和定价，列出信息来源并生成分析报告。
 
 **测试工程师**
 
@@ -281,7 +279,7 @@ http://127.0.0.1:8881/#/onboarding
 
 **程序员 — 场景 2：调研硬件平台**
 
-> Q：帮我调研一下 Spacemit K3 A100 的 AI 指令和编程 example、系统架构、原理、硬件结构
+> 请介绍 SpacemiT K3 A100 的硬件架构和 AI 指令，并提供编程示例。
 
 ### 常见问题
 
@@ -291,4 +289,4 @@ http://127.0.0.1:8881/#/onboarding
 
 **遇到问题**
 
-如果使用中碰到问题，请在项目 issue 区反馈，会及时跟进处理。
+提交问题时，请提供系统版本、应用版本、复现步骤和错误信息。请先移除日志中的密钥和个人信息。

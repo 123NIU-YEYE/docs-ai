@@ -2,7 +2,7 @@
 sidebar_position: 2
 ---
 
-# OpenClaw(云端算力)
+# OpenClaw（云端算力）
 
 ## 环境要求
 
@@ -17,22 +17,22 @@ sidebar_position: 2
 |-----------------------|-----------------------|
 | K1 Buildroot          | ❌ 不支持              |
 | K1 OpenHarmony     | ❌ 不支持              |
-| K1 Bianbu LXQT/GNOME    | ✅ 支持            |
+| K1 Bianbu LXQt/GNOME    | ✅ 支持            |
 | K3 Buildroot          | ❌ 不支持              |
 | K3 OpenHarmony    | ❌ 不支持              |
-| K3 Bianbu LXQT/GNOME  | ✅ 支持                |
+| K3 Bianbu LXQt/GNOME  | ✅ 支持                |
 
-## 普通用户安装 OpenClaw 步骤
+## 安装与配置 OpenClaw
 
-### 1. 安装 nvm，用于 node version 的管理
+### 1. 安装 Node.js 版本管理工具 nvm
 
 ```
 wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
 ```
 
-![alt text](../../../static/image-1.png)
+![在终端中安装 nvm](../../../static/image-1.png)
 
-如果 nvm 找不到，执行以下面的命令：
+如果终端提示找不到 `nvm`，请在当前终端加载 nvm。
 
 ```
 export NVM_DIR="$HOME/.nvm"
@@ -83,28 +83,28 @@ npm install -g --legacy-peer-deps @dengxifeng/openclaw@2026.3.8-riscv64.1 --regi
 npm install -g --legacy-peer-deps ./openclaw-2026.3.8-riscv64.1.tgz
 ```
 
-### 5. 配置 openclaw
+### 5. 配置 OpenClaw
 
-执行以下命令开始配置
-```
+执行以下命令启动配置向导。
+
+```bash
 openclaw onboard
-``` 
+```
 
-安装结束后，开始配置 openclaw，以下为使用 Kimi 模型 的配置示例
-![alt text](../../../static/image-2.png)
+按配置向导选择模型并填写服务商信息。下图以 Kimi 为例。
+![在 OpenClaw 配置向导中选择 Kimi 模型](../../../static/image-2.png)
 
 配置完成后，终端将输出一个带 Token 的本地访问地址，例如：
 
 ```
-http://127.0.0.1:18789/#token=7229793a7a0a32ff206ab91230ac991221c84301dc3447e6
+http://127.0.0.1:18789/#token=<本次生成的令牌>
 ```
 
-在浏览器中打开该链接即可访问 OpenClaw Web UI
+在开发板的浏览器中打开终端输出的完整地址，进入 OpenClaw Web 界面。地址中包含访问令牌，请勿转发。
 
-后面token是在配置结束后，控制台显示的那行
-![alt text](../../../static/image-3.png)
+![OpenClaw 配置完成后的访问提示](../../../static/image-3.png)
 
-## 开发者用户 构建安装、二次开发 openclaw
+## 开发者指南：构建与二次开发
 
 ### 代码仓库
 
