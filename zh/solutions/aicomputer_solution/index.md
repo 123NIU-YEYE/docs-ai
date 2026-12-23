@@ -30,6 +30,8 @@ AI Computer 基于进迭时空 K 系列 RISC-V AI CPU，面向在设备端运行
 
 ## 整体架构
 
+![AI Computer 整体架构：K 系列芯片、AI Infra 软件栈、Agent Harness 与功能 SDK、场景解决方案](images/architecture.png)
+
 | 层次 | 作用 |
 | --- | --- |
 | 场景解决方案与应用 | 将视觉、语音、知识检索等能力组合成应用，提供可运行的示例和使用手册。 |
@@ -40,3 +42,7 @@ AI Computer 基于进迭时空 K 系列 RISC-V AI CPU，面向在设备端运行
 
 - [AI Agent 应用](demos/ai_agent/index.md)　使用云端模型运行 [Claude Code](demos/ai_agent/claude.md)、[OpenClaw](demos/ai_agent/openclaw.md)、[Hermes](demos/ai_agent/hermes.md) 或 [DeepSeek Harness](demos/ai_agent/ds_harness.md)。
 - [其他应用 Demo](demos/other/index.md)　通过 [SpacemiT AI Lab](demos/other/ailab.md) 评估推理性能，或使用[点将（Agentforce）](demos/other/agentforce.md)管理数字员工。
+
+## 目录层级
+
+![AI Computer 文档目录：六类解决方案及配套示例、AI Agent 应用和其他应用 Demo](images/directory.svg)
