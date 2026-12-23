@@ -39,12 +39,17 @@ sidebar_position: 1
     - [AI 语音交互](../solutions/airobot_solution_list.md)  
     - [具身智能应用](../solutions/airobot_solution_list.md)  
     - [典型机器人场景](../solutions/airobot_solution_list.md) 
-- [AI Computer解决方案汇总](../solutions/aicomputer_solution/index.md) 
-    - [知了（Zenow）](../solutions/aicomputer_solution/zenow.md) 
-    - [与会（Yumeet）](../solutions/aicomputer_solution/yumeet.md) 
-    - [见智（Seewise）](../solutions/aicomputer_solution/seewise.md) 
-    - [点将（Agentforce）](../solutions/aicomputer_solution/agentforce.md) 
-    - [SpacemiT AI Lab](../solutions/aicomputer_solution/ailab.md) 
+- [AI Computer 解决方案汇总](../solutions/aicomputer_solution/index.md)
+    - [解决方案](../solutions/aicomputer_solution/solutions/index.md)
+        - [Agent Harness](../solutions/aicomputer_solution/solutions/agent_harness/index.md)
+        - [边缘视觉智能](../solutions/aicomputer_solution/solutions/edge_vision/index.md)
+        - [语音智能](../solutions/aicomputer_solution/solutions/speech/index.md)
+        - [本地知识库](../solutions/aicomputer_solution/solutions/knowledge_base/index.md)
+        - [AI NAS](../solutions/aicomputer_solution/solutions/ai_nas/index.md)
+        - [数字人](../solutions/aicomputer_solution/solutions/digital_human/index.md)
+    - [应用 Demo](../solutions/aicomputer_solution/demos/index.md)
+        - [AI Agent 应用](../solutions/aicomputer_solution/demos/ai_agent/index.md)
+        - [其他应用 Demo](../solutions/aicomputer_solution/demos/other/index.md)
 
 ## 第二章 应用软件栈
 

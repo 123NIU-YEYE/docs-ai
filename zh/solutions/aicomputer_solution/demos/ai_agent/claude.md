@@ -1,3 +1,7 @@
+---
+sidebar_position: 1
+---
+
 <!--
  * Copyright 2022-2023 SPACEMIT. All rights reserved.
  * Use of this source code is governed by a BSD-style license
@@ -6,10 +10,9 @@
  * @Author: David(qiang.fu@spacemit.com)
  * @Date: 2026-03-09 14:26:58
  * @LastEditTime: 2026-05-27 20:31:39
- * @FilePath: \doc\docs-ai\zh\solutions\aicomputer_solution\claude.md
+ * @FilePath: \doc\docs-ai\zh\solutions\aicomputer_solution\demos\ai_agent\claude.md
  * @Description:
 -->
-sidebar_position: 9
 
 # Claude Code(云端算力)
 
@@ -55,7 +58,7 @@ claude --version
 ```
 
 输出版本号表示安装成功：
-![](../static/claude-version.png)
+![](../../../static/claude-version.png)
 
 **注意：对于K1需要安装nvm并切换node.js版本**
 
@@ -95,13 +98,13 @@ claude
 ```
 
 启动界面如下:
-![](../static/claude-use.png)
+![](../../../static/claude-use.png)
 
 Say Hello：
-![](../static/claude-hello.png)
+![](../../../static/claude-hello.png)
 
 执行/model切换模型：
-![](../static/claude-model.png)
+![](../../../static/claude-model.png)
 
 
 在交互式会话中,您可以:
@@ -115,19 +118,19 @@ Say Hello：
 ## 4. 举一个例子
 
 - 输入“帮我写一个程序，调用onnxruntime，下载并使用resnet50模型进行分类，显示分类结果”，Claude开始运行
-![](../static/claude-demo1.png)
+![](../../../static/claude-demo1.png)
 
 - Claude完成了编码，并提供了操作步骤：
-![](../static/claude-demo2.png)
+![](../../../static/claude-demo2.png)
 
 - 执行“run it”，出现异常，Claude自行修复异常中
-![](../static/claude-demo3.png)
+![](../../../static/claude-demo3.png)
 
 - Claude修复完异常后，程序可以正常执行
-![](../static/claude-demo4.png)
+![](../../../static/claude-demo4.png)
 
 - 手动执行程序，可正常执行
-![](../static/claude-demo5.png)
+![](../../../static/claude-demo5.png)
 
 ## 5. 对接端侧AI(简单尝试，无需关注)
 
@@ -162,11 +165,11 @@ llama-server -m Qwen2.5-0.5B-Instruct-Q4_0.gguf -t 8 --host 127.0.0.1 --port 808
 claude --model qwen2.5:0.5b
 ```
 
-![](../static/claude-llama1.png)
+![](../../../static/claude-llama1.png)
 
 hello的耗时特别长，prefill了17000+tokens
 
-![](../static/claude-llama2.png)
+![](../../../static/claude-llama2.png)
 
 后面写算法的耗时明显变短，但准确度欠佳
-![](../static/claude-llama3.png)
+![](../../../static/claude-llama3.png)

@@ -1,4 +1,6 @@
-sidebar_position: 2
+---
+sidebar_position: 1
+---
 
 # AI NAS
 
@@ -28,7 +30,7 @@ sidebar_position: 2
 
 ### 系统架构图
 
-![系统架构图](../static/ainas-arch.png)
+![系统架构图](../../../static/ainas-arch.png)
 
 ## 开发环境
 
@@ -996,7 +998,7 @@ OpenMediaVault（简称 OMV）是一个基于 Debian Linux 的开源网络附加
 [Bianbu OMV开发说明文档](https://gitee.com/bianbu/nas-docs)
 
 基于Bianbu系统移植的openmediavault
-![基于Bianbu系统移植的openmediavault](../static/ainas-openmediavault.png)
+![基于Bianbu系统移植的openmediavault](../../../static/ainas-openmediavault.png)
 
 ### CasaOS
 
@@ -1008,7 +1010,7 @@ CasaOS 是由国内团队 IceWhale Technology（冰鲸科技） 开发的开源�
 [CasaOS开发说明文档](https://wiki.casaos.io/zh/contribute/development)
 
 基于Bianbu系统移植的CasaOS
-![基于Bianbu系统移植的CasaOS](../static/ainas-casaos.png)
+![基于Bianbu系统移植的CasaOS](../../../static/ainas-casaos.png)
 
 
 ## 技术支持
