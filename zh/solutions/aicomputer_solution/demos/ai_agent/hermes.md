@@ -14,7 +14,7 @@ sidebar_position: 3
  * @Description:
 -->
 
-# Hermes Agent(云端算力)
+# Hermes Agent（云端算力）
 
 **Hermes Agent** 是一个开源的 AI 智能体框架，支持多种 LLM provider，具备工具调用、定时任务、MCP 协议、Web 访问等能力，可在终端 CLI 或即时通讯平台（Telegram、Discord 等）中使用。
 
@@ -24,10 +24,10 @@ sidebar_position: 3
 | --------------------- | --------- |
 | K1 Buildroot          | ❌ 不支持 |
 | K1 OpenHarmony        | ❌ 不支持 |
-| K1 Bianbu LXQT/GNOME  | ✅ 支持   |
+| K1 Bianbu LXQt/GNOME  | ✅ 支持   |
 | K3 Buildroot          | ❌ 不支持 |
 | K3 OpenHarmony        | ❌ 不支持 |
-| K3 Bianbu LXQT/GNOME  | ✅ 支持   |
+| K3 Bianbu LXQt/GNOME  | ✅ 支持   |
 
 ## 安装
 
@@ -41,7 +41,7 @@ sudo apt install hermes-agent
 ```
 
 安装完成后即可直接运行 `hermes` 命令，无需额外配置环境。
-![alt text](../../../static/hermes/hermes-agent.png)
+![Hermes Agent 安装后的终端界面](../../../static/hermes/hermes-agent.png)
 
 ### 方式二：源码安装（开发者）
 

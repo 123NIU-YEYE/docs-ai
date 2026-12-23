@@ -2,7 +2,7 @@
 sidebar_position: 2
 ---
 
-# 与会（yumeet）
+# 与会（YuMeet）
 
 **yumeet** 是一个本地运行的 AI 会议助手桌面应用。音频处理、转写、翻译与总结均可在本地完成，用于提升会议记录效率并保护隐私数据。
 
@@ -23,10 +23,10 @@ sidebar_position: 2
 |-----------------------|-----------------------|
 | K1 Buildroot          | ❌ 不支持              |
 | K1 OpenHarmony        | ❌ 不支持              |
-| K1 Bianbu LXQT/GNOME    | ❌ 不支持            |
+| K1 Bianbu LXQt/GNOME    | ❌ 不支持            |
 | K3 Buildroot          | ❌ 不支持              |
 | K3 OpenHarmony       | ❌ 不支持              |
-| K3 Bianbu LXQT/GNOME  | ✅ 支持                |
+| K3 Bianbu LXQt/GNOME  | ✅ 支持                |
 
 ## 技术架构
 

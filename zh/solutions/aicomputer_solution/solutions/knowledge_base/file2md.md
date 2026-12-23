@@ -25,10 +25,10 @@ File2MD 的界面采用 Web 技术实现，但日常使用方式与桌面应用�
 | --- | --- |
 | K1 Buildroot | ❌ 不支持 |
 | K1 OpenHarmony | ❌ 不支持 |
-| K1 Bianbu LXQT/GNOME | ❌ 不支持 |
+| K1 Bianbu LXQt/GNOME | ❌ 不支持 |
 | K3 Buildroot | ❌ 不支持 |
 | K3 OpenHarmony | ❌ 不支持 |
-| K3 Bianbu LXQT/GNOME | ✅ 支持 |
+| K3 Bianbu LXQt/GNOME | ✅ 支持 |
 
 ## 技术架构
 
@@ -57,7 +57,7 @@ File2MD 的界面采用 Web 技术实现，但日常使用方式与桌面应用�
 
 ## 安装
 
-在 K3 Bianbu LXQT/GNOME 环境中执行：
+在 K3 Bianbu LXQt/GNOME 环境中执行：
 
 ```bash
 sudo apt update
