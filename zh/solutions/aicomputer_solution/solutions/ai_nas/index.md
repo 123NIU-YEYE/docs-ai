@@ -17,4 +17,4 @@ sidebar_position: 5
 
 **配套 Demo**
 
-- [AI NAS 平台支持与开发环境](ainas.md)
+- [AI NAS 开发指南](ainas.md)

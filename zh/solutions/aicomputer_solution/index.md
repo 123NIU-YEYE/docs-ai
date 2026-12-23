@@ -26,7 +26,7 @@ AI Computer 基于进迭时空 K 系列 RISC-V AI CPU，面向在设备端运行
 | 并行转写多路音频，或整理会议纪要 | [语音智能](solutions/speech/index.md) | [多路语音识别](solutions/speech/multi_stream_asr.md) · [与会](solutions/speech/yumeet.md) |
 | 把扫描件转成可编辑文档，或针对私有资料提问 | [本地知识库](solutions/knowledge_base/index.md) | [File2MD](solutions/knowledge_base/file2md.md) · [知了](solutions/knowledge_base/zenow.md) |
 | 在家庭或办公存储设备上检索照片、视频和文件 | [AI NAS](solutions/ai_nas/index.md) | [AI NAS 开发指南](solutions/ai_nas/ainas.md) |
-| 为展厅或门店提供可对话的虚拟接待员 | [数字人](solutions/digital_human/index.md) | 文档即将上线 |
+| 为展厅或门店提供可对话的虚拟接待员 | [数字人](solutions/digital_human/index.md) | [数字人使用指南](solutions/digital_human/user_guide.md)（待补充） |
 
 ## 整体架构
 
